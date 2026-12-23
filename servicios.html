@@ -42,24 +42,70 @@
 
 <main>
 
-<section class="cont intro">
-  <h1>Servicios BIM</h1>
-  <p>Trabajamos en proyectos completos o como apoyo a un equipo que ya está en marcha.</p>
+<section class="cabecera">
+  <div class="cont cabecera__inner">
+    <div class="intro">
+      <h1>Servicios BIM</h1>
+      <p>Trabajamos en proyectos completos o como apoyo a un equipo que ya está en marcha.</p>
+    </div>
+    <figure>
+      <img src="images/banner-comas.webp" alt="Modelo BIM: Centro Comercial Comas" width="1000" height="554" fetchpriority="high">
+      <figcaption><a href="proyectos.html#comas">Centro Comercial Comas</a>. Experiencia de Samuel Melendez</figcaption>
+    </figure>
+  </div>
 </section>
 
-<section class="cont bloque" id="servicios">
-  <dl class="servicios">
-    <div><dt>Modelado BIM</dt><dd>Convertimos tus planos y especificaciones en modelos 3D coordinados.<ul><li>Arquitectura, estructura e instalaciones</li><li>Modelos con parámetros para sacar metrados</li><li>Nivel de detalle según lo que necesita el proyecto</li></ul></dd></div>
-    <div><dt>Coordinación BIM</dt><dd>Reunimos los modelos de todas las especialidades para resolver las interferencias antes de la obra.<ul><li>Modelo federado</li><li>Detección de interferencias entre disciplinas</li><li>Reportes claros para cada responsable</li></ul></dd></div>
-    <div><dt>BEP y estándares</dt><dd>Definimos desde el inicio cómo se trabajará BIM en el proyecto.<ul><li>Plan de ejecución BIM (BEP) a medida</li><li>Niveles de desarrollo (LOD)</li><li>Protocolos de entrega, roles y responsabilidades</li></ul></dd></div>
-    <div><dt>Automatización en Revit</dt><dd>Creamos herramientas a medida con pyRevit para las tareas que se repiten. <a href="#automatizacion">Ver qué automatizamos</a></dd></div>
-  </dl>
+<section class="franjas franjas--juntas" id="servicios">
+  <article class="franja">
+    <img src="images/galeria/labrea-5.webp" alt="Colegio La Brea, losa deportiva techada" title="Colegio La Brea, losa deportiva techada" loading="lazy" width="760" height="397">
+    <div class="franja__texto">
+      <h2>Modelado BIM</h2>
+      <p>Convertimos tus planos y especificaciones en modelos 3D coordinados.</p>
+      <ul>
+        <li>Arquitectura, estructura e instalaciones</li>
+        <li>Modelos con parámetros para sacar metrados</li>
+        <li>Nivel de detalle según lo que necesita el proyecto</li>
+      </ul>
+    </div>
+  </article>
+  <article class="franja">
+    <img src="images/galeria/pomabamba-1.webp" alt="Hospital de Pomabamba, modelo federado" title="Hospital de Pomabamba, modelo federado" loading="lazy" width="1200" height="549">
+    <div class="franja__texto">
+      <h2>Coordinación BIM</h2>
+      <p>Reunimos los modelos de todas las especialidades para resolver las interferencias antes de la obra.</p>
+      <ul>
+        <li>Modelo federado</li>
+        <li>Detección de interferencias entre disciplinas</li>
+        <li>Reportes claros para cada responsable</li>
+      </ul>
+    </div>
+  </article>
+  <article class="franja">
+    <img src="images/servicio-estandares.webp" alt="Central Nuclear Vandellós, modelo del emplazamiento" title="Central Nuclear Vandellós, modelo del emplazamiento" loading="lazy" width="1200" height="451">
+    <div class="franja__texto">
+      <h2>BEP y estándares</h2>
+      <p>Definimos desde el inicio cómo se trabajará BIM en el proyecto.</p>
+      <ul>
+        <li>Plan de ejecución BIM (BEP) a medida</li>
+        <li>Niveles de desarrollo (LOD)</li>
+        <li>Protocolos de entrega, roles y responsabilidades</li>
+      </ul>
+    </div>
+  </article>
 </section>
 
-<section class="cont bloque" id="automatizacion">
-  <h2>Automatización en Revit</h2>
-  <p class="nota">Creamos herramientas a medida con pyRevit para modelar, revisar, metrar y emitir planos con menos trabajo manual. Nuestra especialidad son las instalaciones eléctricas y de comunicaciones.</p>
-  <dl class="servicios">
+<section class="auto" id="automatizacion">
+  <div class="auto__inicio">
+    <div class="auto__texto">
+      <h2>Automatización en Revit</h2>
+      <p>Creamos herramientas a medida con pyRevit para modelar, revisar, metrar y emitir planos con menos trabajo manual. Nuestra especialidad son las instalaciones eléctricas y de comunicaciones.</p>
+      <a class="boton boton--claro" href="https://wa.me/51916414866?text=Hola%2C%20quiero%20automatizar%20una%20tarea%20en%20Revit" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+    <img src="images/servicio-automatizacion.webp" alt="Clínica Internacional de San Borja, tuberías eléctricas" title="Clínica Internacional de San Borja, tuberías eléctricas" loading="lazy" width="1200" height="675">
+  </div>
+  <div class="cont bloque">
+  <h3>Qué podemos automatizar</h3>
+  <dl class="tareas">
     <div><dt>Modelado de canalizado</dt><dd>Tuberías EMT, IMC y PVC entre salidas y cajas de pase, con recorrido optimizado, curvas y conexiones incluidas.</dd></div>
     <div><dt>Revisión del modelo</dt><dd>Detección de interferencias en tuberías y bandejas, elementos superpuestos y notas de pases por corregir.</dd></div>
     <div><dt>Parámetros en lote</dt><dd>Nivel, sistema, sector y código de cada elemento, asignados según su posición o su subproyecto.</dd></div>
@@ -68,13 +114,13 @@
     <div><dt>Exportación a DWG y PDF</dt><dd>Láminas exportadas en lote, con nombres de archivo automáticos y ajuste posterior en AutoCAD.</dd></div>
   </dl>
   <h3 class="subtitulo">Cómo desarrollamos una herramienta</h3>
-  <ol class="pasos">
+  <ol class="pasos pasos--fila">
     <li>Revisamos tu proceso y elegimos la tarea que más tiempo consume.</li>
     <li>Desarrollamos la herramienta con tus estándares, familias y parámetros.</li>
     <li>La probamos contigo en pocos elementos antes de usarla en todo el modelo.</li>
     <li>La instalamos y capacitamos a tu equipo para que la use por su cuenta.</li>
   </ol>
-  <a class="boton" href="https://wa.me/51916414866?text=Hola%2C%20quiero%20automatizar%20una%20tarea%20en%20Revit" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  </div>
 </section>
 
 </main>

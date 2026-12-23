@@ -41,11 +41,22 @@ if (filters) {
     if (next) { next.tabIndex = -1; next.focus({ preventScroll: true }); }
   });
   filters.hidden = false;
-  // Si se llega con enlace directo a un proyecto, se muestra aunque esté en "Ver más"
-  const direct = cards.findIndex(c => '#' + c.id === location.hash);
-  if (direct >= limit) limit = Math.ceil((direct + 1) / PAGE) * PAGE;
+  // Un enlace directo a un proyecto lo muestra aunque esté filtrado o en "Ver más"
+  const goTo = id => {
+    const i = cards.findIndex(c => c.id === id);
+    if (i < 0) return false;
+    cat = 'todos';
+    filters.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x.dataset.filter === cat));
+    limit = Math.max(limit, Math.ceil((i + 1) / PAGE) * PAGE);
+    render();
+    cards[i].scrollIntoView();
+    return true;
+  };
   render();
-  if (direct >= 0) cards[direct].scrollIntoView();
+  goTo(location.hash.slice(1));
+  document.querySelectorAll('.cabecera a[href*="#"]').forEach(a => {
+    a.addEventListener('click', e => { if (goTo(a.hash.slice(1))) e.preventDefault(); });
+  });
 }
 
 // Visor de imagenes de proyecto (solo existe en proyectos.html)
