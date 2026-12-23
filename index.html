@@ -11,7 +11,7 @@
 <meta property="og:title" content="BIMEDIFICA | Consultoría BIM en Perú">
 <meta property="og:description" content="Consultoría BIM para edificaciones, infraestructura y minería: modelado, coordinación, estándares y automatización en Revit. Lima, Perú.">
 <meta property="og:url" content="https://bimedifica.com/">
-<meta property="og:image" content="https://bimedifica.com/images/img1.png">
+<meta property="og:image" content="https://bimedifica.com/images/compartir.jpg">
 <meta property="og:locale" content="es_PE">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/favicon.ico?v=2" sizes="any">
@@ -42,74 +42,122 @@
 
 <main>
 
-<section class="cont portada">
-  <div>
-    <h1>Consultoría BIM para edificaciones, infraestructura y minería</h1>
-    <p>Modelamos, coordinamos y documentamos proyectos de construcción. También desarrollamos herramientas a medida para Revit.</p>
-    <div class="portada__acciones">
-      <a class="boton" href="proyectos.html">Ver proyectos</a>
-      <a href="#contacto">Consultar por un proyecto</a>
+<section class="banner" aria-label="Presentación">
+  <div class="cont banner__inner">
+    <div class="banner__texto">
+      <h1>Consultoría BIM para edificaciones, infraestructura y minería</h1>
+      <p>Modelamos, coordinamos y documentamos tu proyecto antes de que llegue a la obra.</p>
+      <div class="portada__acciones">
+        <a class="boton boton--claro" href="#contacto">Consultar por un proyecto</a>
+        <a href="proyectos.html">Ver los 41 proyectos</a>
+      </div>
+    </div>
+    <div class="banner__modelos" id="banner" role="group" aria-label="Modelos de proyectos">
+      <div class="banner__lista" aria-live="polite">
+        <figure class="banner__item">
+          <img src="images/banner-hotelnasca.webp" alt="Modelo BIM: Hotel Nasca" width="1191" height="620" fetchpriority="high">
+          <figcaption><a href="proyectos.html#hotelnasca">Hotel Nasca</a><br>Remodelación y ampliación, modelo federado. Experiencia de Samuel Melendez</figcaption>
+        </figure>
+        <figure class="banner__item" hidden>
+          <img src="images/banner-flotacion.webp" alt="Modelo BIM: Planta de flotación de dos líneas" width="1198" height="671" loading="lazy">
+          <figcaption><a href="proyectos.html#flotacion2l">Planta de flotación de dos líneas</a><br>Minería, modelo integrado. Experiencia de Samuel Melendez</figcaption>
+        </figure>
+        <figure class="banner__item" hidden>
+          <img src="images/banner-alborada.webp" alt="Modelo BIM: Conjunto Residencial Alborada" width="1198" height="849" loading="lazy">
+          <figcaption><a href="proyectos.html#alborada">Conjunto Residencial Alborada</a><br>27 modelos reunidos en uno. Experiencia de Samuel Melendez</figcaption>
+        </figure>
+      </div>
+      <div class="banner__flechas" hidden>
+        <button type="button" data-paso="-1" aria-label="Modelo anterior">&#8592;</button>
+        <button type="button" data-paso="1" aria-label="Modelo siguiente">&#8594;</button>
+      </div>
     </div>
   </div>
-  <figure>
-    <img src="images/portada-highliving.webp" alt="Modelo BIM federado del edificio High Living, con sus sótanos" width="747" height="1000">
-    <figcaption>Edificio High Living, modelo federado. Experiencia de Samuel Melendez.</figcaption>
-  </figure>
+</section>
+
+<section class="cont bloque visor-bim" id="especialidades">
+  <div class="visor-bim__panel">
+    <h2>Un edificio, visto por especialidad</h2>
+    <p>Edificio High Living. Elige una especialidad para ver su modelo.</p>
+    <div class="visor-bim__botones" id="visorBotones" role="group" aria-label="Especialidades">
+        <button type="button" aria-pressed="true" data-img="images/galeria/highliving-1.webp" data-texto="Todas las especialidades reunidas para revisar el edificio completo.">Modelo federado</button>
+        <button type="button" aria-pressed="false" data-img="images/galeria/highliving-2.webp" data-texto="Muros, losas, vigas y sótanos.">Estructuras</button>
+        <button type="button" aria-pressed="false" data-img="images/galeria/highliving-3.webp" data-texto="Fachadas, tabiques, acabados y terrazas.">Arquitectura</button>
+        <button type="button" aria-pressed="false" data-img="images/galeria/highliving-4.webp" data-texto="Redes de agua y desagüe en todos los pisos.">Sanitarias</button>
+        <button type="button" aria-pressed="false" data-img="images/galeria/highliving-5.webp" data-texto="Montantes y ramales hacia cada departamento.">Gas</button>
+        <button type="button" aria-pressed="false" data-img="images/galeria/highliving-6.webp" data-texto="Montante principal y redes en los niveles inferiores.">Contra incendios</button>
+        <button type="button" aria-pressed="false" data-img="images/galeria/highliving-7.webp" data-texto="Bandejas, tableros, salidas y paneles solares.">Eléctricas</button>
+    </div>
+    <p class="visor-bim__texto" id="visorTexto" aria-live="polite">Todas las especialidades reunidas para revisar el edificio completo.</p>
+    <p class="dato">Experiencia de Samuel Melendez</p>
+  </div>
+  <div class="visor-bim__imagen"><img id="visorImg" src="images/galeria/highliving-1.webp" alt="Edificio High Living: Modelo federado" width="747" height="1000" loading="lazy"></div>
+</section>
+
+<section class="franjas" id="servicios">
+  <h2 class="cont">Servicios</h2>
+  <article class="franja">
+    <img src="images/servicio-modelado.webp" alt="Planta de flotación, detalle de plataformas y equipos" title="Planta de flotación, detalle de plataformas y equipos" loading="lazy" width="1196" height="654">
+    <div class="franja__texto">
+      <h3>Modelado BIM</h3>
+      <p>Modelos de arquitectura, estructura e instalaciones, con el nivel de detalle que pide el proyecto y listos para sacar metrados.</p>
+      <a href="servicios.html">Ver servicios</a>
+    </div>
+  </article>
+  <article class="franja">
+    <img src="images/servicio-coordinacion.webp" alt="Clínica Internacional de San Borja, modelo de coordinación" title="Clínica Internacional de San Borja, modelo de coordinación" loading="lazy" width="1045" height="1000">
+    <div class="franja__texto">
+      <h3>Coordinación BIM</h3>
+      <p>Reunimos los modelos de todas las especialidades y resolvemos las interferencias antes de que lleguen a la obra.</p>
+      <a href="servicios.html">Ver servicios</a>
+    </div>
+  </article>
+  <article class="franja">
+    <img src="images/servicio-estandares.webp" alt="Central Nuclear Vandellós, modelo del emplazamiento" title="Central Nuclear Vandellós, modelo del emplazamiento" loading="lazy" width="1200" height="451">
+    <div class="franja__texto">
+      <h3>BEP y estándares</h3>
+      <p>Plan de ejecución BIM, niveles de desarrollo, protocolos de entrega y responsabilidades.</p>
+      <a href="servicios.html">Ver servicios</a>
+    </div>
+  </article>
+  <article class="franja">
+    <img src="images/servicio-automatizacion.webp" alt="Clínica Internacional de San Borja, tuberías eléctricas" title="Clínica Internacional de San Borja, tuberías eléctricas" loading="lazy" width="1200" height="675">
+    <div class="franja__texto">
+      <h3>Automatización en Revit</h3>
+      <p>Herramientas a medida con pyRevit para modelar, revisar, metrar y emitir planos con menos trabajo manual.</p>
+      <a href="servicios.html#automatizacion">Ver qué automatizamos</a>
+    </div>
+  </article>
 </section>
 
 <section class="cont bloque" id="proyectos">
   <div class="titulo">
     <h2>Proyectos</h2>
     <a href="proyectos.html">Ver los 41 proyectos</a>
+    <p class="titulo__nota">Proyectos propios y experiencia profesional de nuestros colaboradores.</p>
   </div>
-  <ul class="proyectos">
-      <li>
-        <img src="images/proy-clinica.webp" alt="Modelo BIM: Clínica Internacional, San Borja" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Clínica Internacional, San Borja</h3>
-        <p>Coordinación MEP, planos de construcción y modelo as-built.</p>
-        <p class="dato">Salud, LOD 400</p>
-      </li>
-      <li>
-        <img src="images/proy-flotacion2l.webp" alt="Modelo BIM: Planta de flotación de dos líneas" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Planta de flotación de dos líneas</h3>
-        <p>Tuberías de proceso, equipos, plataformas y estructuras metálicas.</p>
-        <p class="dato">Minería</p>
-      </li>
-      <li>
-        <img src="images/proy-labrea.webp" alt="Modelo BIM: Colegio La Brea" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Colegio La Brea</h3>
-        <p>Coordinación en obra, reportes 4D y 5D, y parámetros COBie.</p>
-        <p class="dato">Educación, Chiclayo</p>
-      </li>
-      <li>
-        <img src="images/proy-hotelnasca.webp" alt="Modelo BIM: Hotel Nasca" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Hotel Nasca</h3>
-        <p>Remodelación y ampliación por fases, con lo existente y lo nuevo en modelos separados.</p>
-        <p class="dato">Edificaciones</p>
-      </li>
-      <li>
-        <img src="images/proy-santander.webp" alt="Modelo BIM: Puerto de Santander" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Puerto de Santander</h3>
-        <p>Modelo de la terminal a partir de nube de puntos.</p>
-        <p class="dato">Infraestructura, LOD 300</p>
-      </li>
-      <li>
-        <img src="images/proy-alfonso.webp" alt="Modelo BIM: Multifamiliar Alfonso Suárez" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Multifamiliar Alfonso Suárez</h3>
-        <p>Arquitectura, estructura e instalaciones, con planos, metrados y cronograma.</p>
-        <p class="dato">Vivienda, LOD 300</p>
-      </li>
-  </ul>
-</section>
-
-<section class="cont bloque" id="servicios">
-  <h2>Servicios</h2>
-  <dl class="servicios">
-      <div><dt>Modelado BIM</dt><dd>Modelos de arquitectura, estructura e instalaciones, con el nivel de detalle que pide el proyecto y listos para sacar metrados.</dd></div>
-      <div><dt>Coordinación BIM</dt><dd>Reunimos los modelos de todas las especialidades, detectamos interferencias y entregamos reportes claros para resolverlas antes de la obra.</dd></div>
-      <div><dt>BEP y estándares</dt><dd>Plan de ejecución BIM, niveles de desarrollo, protocolos de entrega y responsabilidades.</dd></div>
-      <div><dt>Automatización en Revit</dt><dd>Herramientas a medida con pyRevit para modelar, revisar, metrar y emitir planos. <a href="servicios.html#automatizacion">Ver qué automatizamos</a></dd></div>
-  </dl>
+  <div class="mosaico">
+    <a href="proyectos.html#labrea">
+      <img src="images/proy-labrea.webp" alt="Modelo BIM: Colegio La Brea" loading="lazy" width="1200" height="675">
+      <span><strong>Colegio La Brea</strong> Coordinación en obra, reportes 4D y 5D, y parámetros COBie. Chiclayo.</span>
+    </a>
+    <a href="proyectos.html#pomabamba">
+      <img src="images/proy-pomabamba.webp" alt="Modelo BIM: Hospital de Pomabamba" loading="lazy" width="1200" height="675">
+      <span><strong>Hospital de Pomabamba</strong> Salud</span>
+    </a>
+    <a href="proyectos.html#santander">
+      <img src="images/proy-santander.webp" alt="Modelo BIM: Puerto de Santander" loading="lazy" width="1200" height="675">
+      <span><strong>Puerto de Santander</strong> Infraestructura</span>
+    </a>
+    <a href="proyectos.html#barrenechea">
+      <img src="images/proy-barrenechea.webp" alt="Modelo BIM: Edificio Barrenechea" loading="lazy" width="1200" height="675">
+      <span><strong>Edificio Barrenechea</strong> Edificaciones</span>
+    </a>
+    <a href="proyectos.html#alfonso">
+      <img src="images/proy-alfonso.webp" alt="Modelo BIM: Multifamiliar Alfonso Suárez" loading="lazy" width="1200" height="675">
+      <span><strong>Multifamiliar Alfonso Suárez</strong> Vivienda</span>
+    </a>
+  </div>
 </section>
 
 <section class="cont bloque equipo" id="equipo">

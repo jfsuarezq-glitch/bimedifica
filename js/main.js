@@ -41,7 +41,11 @@ if (filters) {
     if (next) { next.tabIndex = -1; next.focus({ preventScroll: true }); }
   });
   filters.hidden = false;
+  // Si se llega con enlace directo a un proyecto, se muestra aunque esté en "Ver más"
+  const direct = cards.findIndex(c => '#' + c.id === location.hash);
+  if (direct >= limit) limit = Math.ceil((direct + 1) / PAGE) * PAGE;
   render();
+  if (direct >= 0) cards[direct].scrollIntoView();
 }
 
 // Visor de imagenes de proyecto (solo existe en proyectos.html)
@@ -92,5 +96,38 @@ if (lb) {
       e.preventDefault();
       f[(f.indexOf(document.activeElement) + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
     }
+  });
+}
+
+// Banner de Inicio: modelos que se cambian con flechas
+const banner = document.getElementById('banner');
+if (banner) {
+  const items = [...banner.querySelectorAll('.banner__item')];
+  let current = 0;
+  const arrows = banner.querySelector('.banner__flechas');
+  arrows.hidden = false;
+  arrows.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    items[current].hidden = true;
+    current = (current + Number(b.dataset.paso) + items.length) % items.length;
+    items[current].hidden = false;
+  });
+}
+
+// Visor de especialidades de Inicio
+const tabs = document.getElementById('visorBotones');
+if (tabs) {
+  const img = document.getElementById('visorImg');
+  const text = document.getElementById('visorTexto');
+  const preload = b => { new Image().src = b.dataset.img; };
+  tabs.addEventListener('pointerover', e => { const b = e.target.closest('button'); if (b) preload(b); });
+  tabs.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    tabs.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    img.src = b.dataset.img;
+    img.alt = `Edificio High Living: ${b.textContent}`;
+    text.textContent = b.dataset.texto;
   });
 }
