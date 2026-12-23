@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Proyectos BIM — Portafolio de Casos | BIMEDIFICA</title>
+<title>Proyectos BIM: Portafolio de Casos | BIMEDIFICA</title>
 <meta name="description" content="Proyectos propios y participaciones de nuestro equipo en distintos roles y etapas del ciclo BIM: edificaciones, minería, infraestructura y más.">
 <link rel="canonical" href="https://bimedifica.com/proyectos.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BIMEDIFICA">
-<meta property="og:title" content="Proyectos BIM — BIMEDIFICA">
+<meta property="og:title" content="Proyectos BIM: BIMEDIFICA">
 <meta property="og:description" content="Proyectos propios y participaciones de nuestro equipo en distintos roles y etapas del ciclo BIM: edificaciones, minería, infraestructura y más.">
 <meta property="og:url" content="https://bimedifica.com/proyectos.html">
 <meta property="og:image" content="https://bimedifica.com/images/proy-marcona.webp">
@@ -20,603 +20,380 @@
 <meta name="theme-color" content="#123A5F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sitio.css">
 </head>
 <body>
 
-<!-- NAV -->
 <header class="nav" id="top">
-  <div class="nav__inner">
-    <a href="index.html" class="nav__logo">
-      <img src="images/img2.png?v=2" alt="BIMEDIFICA">
-    </a>
-    <nav class="nav__links" id="navLinks">
+  <div class="cont nav__inner">
+    <a href="index.html" class="nav__logo"><img src="images/img2.png?v=2" alt="BIMEDIFICA"></a>
+    <nav class="nav__links" id="navLinks" aria-label="Principal">
       <a href="index.html">Inicio</a>
       <a href="nosotros.html">Nosotros</a>
       <a href="servicios.html">Servicios</a>
-      <a href="proyectos.html" class="is-active">Proyectos</a>
+      <a href="proyectos.html" class="is-active" aria-current="page">Proyectos</a>
       <a href="equipo.html">Equipo</a>
+      <a href="index.html#contacto">Contacto</a>
     </nav>
-    <div class="nav__actions">
-      <a href="index.html#contacto" class="btn btn--primary btn--small">Contactar</a>
-      <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+    <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main>
 
-<!-- PROYECTOS -->
-<section class="projects" id="proyectos">
-  <div class="section-head" style="max-width:var(--container);margin-inline:auto;">
-    <p class="eyebrow">Proyectos</p>
-    <h2>Proyectos destacados</h2>
-    <p class="section-head__note">Proyectos propios y experiencia profesional de nuestros colaboradores, en distintos roles y etapas del ciclo BIM. Incluye trabajos realizados para empleadores anteriores.</p>
+<section class="cont intro">
+  <h1>Proyectos</h1>
+  <p>Proyectos propios y experiencia profesional de nuestros colaboradores, en distintos roles y etapas. Incluye trabajos realizados para empleadores anteriores.</p>
+</section>
+
+<section class="cont bloque" id="proyectos">
+  <div class="filtros" id="filters" role="group" aria-label="Filtrar proyectos por sector" hidden>
+    <button type="button" data-filter="todos" aria-pressed="true">Todos <span>(41)</span></button>
+    <button type="button" data-filter="mineria" aria-pressed="false">Minería <span>(5)</span></button>
+    <button type="button" data-filter="infraestructura" aria-pressed="false">Infraestructura <span>(2)</span></button>
+    <button type="button" data-filter="salud" aria-pressed="false">Salud <span>(2)</span></button>
+    <button type="button" data-filter="energia" aria-pressed="false">Energía <span>(1)</span></button>
+    <button type="button" data-filter="educacion" aria-pressed="false">Educación <span>(7)</span></button>
+    <button type="button" data-filter="edificaciones" aria-pressed="false">Edificaciones <span>(24)</span></button>
   </div>
-  <div class="filters" id="filters" role="group" aria-label="Filtrar proyectos por sector" hidden>
-    <button type="button" data-filter="todos" aria-pressed="true">Todos <span>41</span></button>
-    <button type="button" data-filter="mineria" aria-pressed="false">Minería <span>5</span></button>
-    <button type="button" data-filter="infraestructura" aria-pressed="false">Infraestructura <span>2</span></button>
-    <button type="button" data-filter="salud" aria-pressed="false">Salud <span>2</span></button>
-    <button type="button" data-filter="energia" aria-pressed="false">Energía <span>1</span></button>
-    <button type="button" data-filter="educacion" aria-pressed="false">Educación <span>7</span></button>
-    <button type="button" data-filter="edificaciones" aria-pressed="false">Edificaciones <span>24</span></button>
-  </div>
-  <div class="projects__grid" id="projectsGrid">
-
-    <article class="project-card" data-cat="edificaciones">
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-alfonso.webp" alt="Modelo BIM seccionado del edificio multifamiliar Alfonso Su&aacute;rez" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Multifamiliar Alfonso Su&aacute;rez</h3>
-      </div>
-      <div class="project-card__body">
-        <p>Dise&ntilde;o de arquitectura, estructura e instalaciones en LOD 300. Emisi&oacute;n de planos para construcci&oacute;n, metrados y cronograma de obra.</p>
-        <div class="tags"><span>Vivienda</span><span>LOD 300</span><span>Planos</span><span>Metrados</span><span>Cronograma</span></div>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="mineria">
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-hpgr.webp" alt="Modelo BIM federado de una planta de beneficio con circuito HPGR" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Planta de Beneficio &mdash; Circuito HPGR</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Coordinaci&oacute;n del modelo BIM de una planta de beneficio con circuito HPGR: obras civiles, estructuras met&aacute;licas, bandejas el&eacute;ctricas, tuber&iacute;as y equipos mec&aacute;nicos. Georreferenciaci&oacute;n e integraci&oacute;n de los edificios de zarandas, HPGR y silos en un modelo federado para revisi&oacute;n de interferencias.</p>
-        <div class="tags"><span>Miner&iacute;a</span><span>Modelo federado</span><span>Georreferenciaci&oacute;n</span><span>Interferencias</span></div>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="salud" data-gallery='[["images/galeria/clinica-1.webp", "Modelo de coordinación"], ["images/galeria/clinica-2.webp", "Redes MEP por piso"], ["images/galeria/clinica-3.webp", "Red de conduits"], ["images/galeria/clinica-4.webp", "Detalle de recorrido de conduits"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-clinica.webp" alt="Modelo BIM de instalaciones MEP de la Cl&iacute;nica Internacional" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Cl&iacute;nica Internacional &mdash; Sede San Borja</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Jeans Suarez y Samuel Melendez</p>
-        <p>Modelado y coordinaci&oacute;n BIM-MEP para infraestructura hospitalaria privada en Lima. Entregables: planos de construcci&oacute;n, modelo Asbuilt, metrados y par&aacute;metros COBie.</p>
-        <div class="tags"><span>Coordinaci&oacute;n BIM</span><span>MEP</span><span>LOD 400</span><span>Asbuilt</span></div>
-        <button type="button" class="project-card__more">Ver 4 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/highliving-1.webp", "Modelo federado"], ["images/galeria/highliving-2.webp", "Estructuras"], ["images/galeria/highliving-3.webp", "Arquitectura"], ["images/galeria/highliving-4.webp", "Instalaciones sanitarias"], ["images/galeria/highliving-5.webp", "Gas"], ["images/galeria/highliving-6.webp", "Protección contra incendios"], ["images/galeria/highliving-7.webp", "Instalaciones eléctricas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-highliving.webp" alt="Modelo BIM: Edificio High Living" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio High Living</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Integración de los modelos de arquitectura, estructuras y MEP, con seguimiento del modelo durante la construcción.</p>
-        <div class="tags"><span>Edificaciones</span><span>Modelo federado</span><span>MEP</span><span>2022 – 2023</span></div>
-        <button type="button" class="project-card__more">Ver 7 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="mineria" data-gallery='[["images/galeria/flotacion2l-1.webp", "Modelo integrado"], ["images/galeria/flotacion2l-2.webp", "Detalle de plataformas y equipos"], ["images/galeria/flotacion2l-3.webp", "Celdas de flotación"], ["images/galeria/flotacion2l-4.webp", "Recorrido general de tuberías"], ["images/galeria/flotacion2l-5.webp", "Vista posterior de la planta"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-flotacion2l.webp" alt="Modelo BIM de una planta de flotaci&oacute;n de dos l&iacute;neas" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Planta de Flotaci&oacute;n &mdash; Dos L&iacute;neas</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelado BIM de una planta de flotaci&oacute;n de dos l&iacute;neas: tuber&iacute;as de proceso, equipos principales, plataformas y estructuras met&aacute;licas. Compatibilizaci&oacute;n entre disciplinas para la integraci&oacute;n del modelo y detecci&oacute;n temprana de interferencias.</p>
-        <div class="tags"><span>Miner&iacute;a</span><span>Modelado BIM</span><span>Interferencias</span><span>Tuber&iacute;as de proceso</span></div>
-        <button type="button" class="project-card__more">Ver 5 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="educacion" data-gallery='[["images/galeria/labrea-1.webp", "Modelo del colegio"], ["images/galeria/labrea-2.webp", "Patio principal"], ["images/galeria/labrea-3.webp", "Pabellón de aulas"], ["images/galeria/labrea-4.webp", "Interior de aula"], ["images/galeria/labrea-5.webp", "Losa deportiva techada"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-labrea.webp" alt="Modelo BIM del Colegio IE La Brea" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Colegio IE La Brea</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Jeans Suarez</p>
-        <p>Coordinaci&oacute;n BIM general en obra. Control del modelo, gesti&oacute;n de RDIs, reportes de avance 4D y 5D, reuniones ICE para resoluci&oacute;n de incompatibilidades y par&aacute;metros COBie de mobiliario.</p>
-        <div class="tags"><span>Coordinaci&oacute;n BIM</span><span>4D</span><span>5D</span><span>RDIs</span><span>COBie</span></div>
-        <button type="button" class="project-card__more">Ver 5 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/alborada-1.webp", "Modelo federado"], ["images/galeria/alborada-2.webp", "Vista posterior"], ["images/galeria/alborada-3.webp", "Vista lateral"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-alborada.webp" alt="Modelo BIM: Conjunto Residencial Alborada" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Conjunto Residencial Alborada</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Integración de 27 modelos de arquitectura, estructuras y MEP, organizados por edificio y áreas comunes.</p>
-        <div class="tags"><span>Vivienda</span><span>27 modelos</span><span>Modelo federado</span><span>2023</span></div>
-        <button type="button" class="project-card__more">Ver 3 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="infraestructura" data-gallery='[["images/galeria/santander-1.webp", "Vista general de la terminal"], ["images/galeria/santander-2.webp", "Accesos y edificaciones"], ["images/galeria/santander-3.webp", "Estacionamiento y circulación"], ["images/galeria/santander-4.webp", "Detalle del modelo"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-santander.webp" alt="Modelo BIM de la terminal portuaria de Santander" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Santander Port</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Jeans Suarez</p>
-        <p>Modelado 3D de terminal portuaria a partir de nube de puntos, con levantamiento del estado existente como base para el dise&ntilde;o.</p>
-        <div class="tags"><span>Portuario</span><span>Nube de puntos</span><span>LOD 300</span><span>Modelado 3D</span></div>
-        <button type="button" class="project-card__more">Ver 4 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/hotelnasca-1.webp", "Modelo federado"], ["images/galeria/hotelnasca-2.webp", "Estructura existente"], ["images/galeria/hotelnasca-3.webp", "Estructura nueva"], ["images/galeria/hotelnasca-4.webp", "Arquitectura nueva"], ["images/galeria/hotelnasca-5.webp", "Instalaciones sanitarias"], ["images/galeria/hotelnasca-6.webp", "Protección contra incendios"], ["images/galeria/hotelnasca-7.webp", "Instalaciones mecánicas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-hotelnasca.webp" alt="Modelo BIM: Hotel Nasca" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Hotel Nasca</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Remodelación y ampliación por fases: modelos separados de lo existente y lo nuevo, integrados con los sistemas MEP.</p>
-        <div class="tags"><span>Hotelería</span><span>Remodelación</span><span>MEP</span><span>2023</span></div>
-        <button type="button" class="project-card__more">Ver 7 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones">
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-fortaleza.webp" alt="Render del proyecto de vivienda Casa Playa Fortaleza" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Casa Playa Fortaleza</h3>
-      </div>
-      <div class="project-card__body">
-        <p>Dise&ntilde;o de arquitectura, estructura e instalaciones en LOD 300. Emisi&oacute;n de planos para construcci&oacute;n, metrados y cronograma de obra.</p>
-        <div class="tags"><span>Vivienda</span><span>LOD 300</span><span>Planos</span><span>Metrados</span><span>Cronograma</span></div>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="mineria" data-gallery='[["images/galeria/marcona-1.webp", "Faja transportadora"], ["images/galeria/marcona-2.webp", "Torres de transferencia y fajas"], ["images/galeria/marcona-3.webp", "Equipos mecánicos"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-marcona.webp" alt="Modelo BIM de la planta de beneficio y muelle de embarque, Marcona" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>3.&ordf; L&iacute;nea de Producci&oacute;n &mdash; Planta de Beneficio y Muelle</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Jeans Suarez</p>
-        <p>Modelado 3D LOD 500 de planta concentradora y muelle de embarque. Revisi&oacute;n de interferencias, gesti&oacute;n de RFIs, metrados, control de avance BIM y entregables contractuales.</p>
-        <div class="tags"><span>Infraestructura</span><span>LOD 500</span><span>Interferencias</span><span>RFIs</span><span>Metrados</span></div>
-        <button type="button" class="project-card__more">Ver 3 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="salud" data-gallery='[["images/galeria/pomabamba-1.webp", "Modelo del hospital"], ["images/galeria/pomabamba-2.webp", "Redes MEP"], ["images/galeria/pomabamba-3.webp", "Recorrido de bandejas y conduits"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-pomabamba.webp" alt="Modelo BIM coordinado del Hospital de Apoyo Pomabamba" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Hospital de Apoyo Pomabamba</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Jeans Suarez</p>
-        <p>Coordinaci&oacute;n BIM-MEP en proyecto de salud de alta complejidad. Gesti&oacute;n de planos de construcci&oacute;n, modelo y planos Asbuilt, metrados y par&aacute;metros COBie para operaci&oacute;n y mantenimiento.</p>
-        <div class="tags"><span>Coordinaci&oacute;n BIM</span><span>MEP</span><span>COBie</span><span>Asbuilt</span></div>
-        <button type="button" class="project-card__more">Ver 3 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="energia">
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-vandellos.webp" alt="Modelo BIM de edificaciones de la central nuclear de Vandell&oacute;s" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Central Nuclear Vandell&oacute;s</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Jeans Suarez</p>
-        <p>Modelado de edificaciones de la central en latencia, con generaci&oacute;n de planos y metrados a partir del modelo.</p>
-        <div class="tags"><span>Energ&iacute;a</span><span>LOD 300</span><span>Modelado</span><span>Metrados</span></div>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="educacion" data-gallery='[["images/galeria/mparado-1.webp", "Modelo del colegio"], ["images/galeria/mparado-2.webp", "Redes de servicios"], ["images/galeria/mparado-3.webp", "Detalle MEP"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-mparado.webp" alt="Modelo BIM de uno de los colegios del Paquete 9 ARCC, Chiclayo" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>5 Colegios &mdash; Paquete 9 ARCC, Chiclayo</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Jeans Suarez</p>
-        <p>Modelado y coordinaci&oacute;n BIM en 5 colegios para el programa ARCC. Modelos Asbuilt LOD 400, planos, metrados, par&aacute;metros COBie y coordinaci&oacute;n con proyectistas en reuniones ICE.</p>
-        <div class="tags"><span>Modelado BIM</span><span>LOD 400</span><span>Metrados</span><span>COBie</span><span>ARCC</span></div>
-        <button type="button" class="project-card__more">Ver 3 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones">
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-sunsetgolf.webp" alt="Modelo BIM del edificio multifamiliar Sunset Golf" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Multifamiliar Sunset Golf</h3>
-      </div>
-      <div class="project-card__body">
-        <p>Modelado 3D y coordinaci&oacute;n BIM para un edificio multifamiliar de m&aacute;s de 6000 m&sup2;, integrando arquitectura, estructuras, MEP y topograf&iacute;a en Revit. Detecci&oacute;n de interferencias, validaci&oacute;n de criterios de dise&ntilde;o y extracci&oacute;n de metrados de movimiento de tierras.</p>
-        <div class="tags"><span>Vivienda</span><span>Coordinaci&oacute;n BIM</span><span>Revit</span><span>Interferencias</span><span>Metrados</span></div>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="educacion">
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-9colegios.webp" alt="Modelo BIM de uno de los colegios del Paquete 5 ARCC, Lima" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>9 Colegios &mdash; Paquete 5 ARCC, Lima</h3>
-      </div>
-      <div class="project-card__body">
-        <p>Modelado BIM y movimiento de tierras para el Paquete 5 de Escuelas Bicentenario (ARCC) en Lima, que comprende 9 instituciones educativas. Plataformado y modelado 3D de excavaciones y rellenos en Revit, integrado con Civil 3D para el c&aacute;lculo y validaci&oacute;n de metrados.</p>
-        <div class="tags"><span>Educaci&oacute;n</span><span>ARCC</span><span>Movimiento de tierras</span><span>Civil 3D</span><span>Metrados</span></div>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="mineria" data-gallery='[["images/galeria/flotacionauto-1.webp", "Modelo integrado"], ["images/galeria/flotacionauto-2.webp", "Celdas de flotación y canaleta"], ["images/galeria/flotacionauto-3.webp", "Estructura de soporte de equipos"], ["images/galeria/flotacionauto-4.webp", "Rack de tuberías"], ["images/galeria/flotacionauto-5.webp", "Bandejas portacables"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-flotacionauto.webp" alt="Modelo BIM de una l&iacute;nea de planta de flotaci&oacute;n automatizada" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Planta de Flotaci&oacute;n Automatizada</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelado BIM de una l&iacute;nea de planta de flotaci&oacute;n automatizada, con el sistema integral de tuber&iacute;as de proceso, equipos electromec&aacute;nicos y estructuras de soporte. Coordinaci&oacute;n multidisciplinaria orientada a la constructibilidad.</p>
-        <div class="tags"><span>Miner&iacute;a</span><span>Automatizaci&oacute;n</span><span>Modelado BIM</span><span>Constructibilidad</span></div>
-        <button type="button" class="project-card__more">Ver 5 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="infraestructura" data-gallery='[["images/galeria/salaselectricas-1.webp", "Nube de puntos"], ["images/galeria/salaselectricas-2.webp", "Modelo BIM"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-salaselectricas.webp" alt="Nube de puntos de salas el&eacute;ctricas de un aeropuerto para modelado Asbuilt" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Salas El&eacute;ctricas de Aeropuerto (Asbuilt)</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelado BIM Asbuilt de salas el&eacute;ctricas a partir de nube de puntos y ortofotograf&iacute;as, para documentaci&oacute;n, operaci&oacute;n y mantenimiento de la infraestructura aeroportuaria.</p>
-        <div class="tags"><span>Aeroportuario</span><span>Nube de puntos</span><span>Asbuilt</span><span>Alta precisi&oacute;n</span></div>
-        <button type="button" class="project-card__more">Ver 2 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="mineria">
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-tunelfajas.webp" alt="Modelo BIM de un t&uacute;nel para fajas transportadoras en una operaci&oacute;n minera" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>T&uacute;nel para Fajas Transportadoras</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelado BIM de un t&uacute;nel para fajas transportadoras en una operaci&oacute;n minera: concreto armado, cimentaciones y componentes estructurales para la integraci&oacute;n del sistema de transporte de mineral.</p>
-        <div class="tags"><span>Miner&iacute;a</span><span>Modelado BIM</span><span>Concreto armado</span><span>Transporte de mineral</span></div>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="educacion" data-gallery='[["images/galeria/santalucia-1.webp", "Conjunto de edificios"], ["images/galeria/santalucia-2.webp", "Estructura del polideportivo"], ["images/galeria/santalucia-3.webp", "Nave de estructura metálica"], ["images/galeria/santalucia-4.webp", "Pabellón de tres pisos"], ["images/galeria/santalucia-5.webp", "Pabellón escalonado"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-santalucia.webp" alt="Modelo BIM: Colegio Santa Lucía" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Colegio Santa Lucía</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelos estructurales de concreto y acero de los edificios del colegio, integrados en coordenadas compartidas.</p>
-        <div class="tags"><span>Educación</span><span>Estructuras</span><span>Coordinación BIM</span></div>
-        <button type="button" class="project-card__more">Ver 5 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="educacion">
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-joseolaya.webp" alt="Modelo BIM: Colegio José Olaya" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Colegio José Olaya</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelo estructural del campus: pabellones de aulas, estructura de techos y cerco perimétrico.</p>
-        <div class="tags"><span>Educación</span><span>Estructuras</span><span>Modelado BIM</span></div>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="educacion" data-gallery='[["images/galeria/utec-1.webp", "Estructuras"], ["images/galeria/utec-2.webp", "Aulas"], ["images/galeria/utec-3.webp", "Instalaciones mecánicas"], ["images/galeria/utec-4.webp", "Instalaciones eléctricas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-utec.webp" alt="Modelo BIM: UTEC" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>UTEC</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelos por disciplina de un proyecto universitario: estructuras, aulas y sistemas MEP.</p>
-        <div class="tags"><span>Educación</span><span>Estructuras</span><span>MEP</span></div>
-        <button type="button" class="project-card__more">Ver 4 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/hanan-1.webp", "Modelo federado"], ["images/galeria/hanan-2.webp", "Estructuras"], ["images/galeria/hanan-3.webp", "Arquitectura"], ["images/galeria/hanan-4.webp", "Instalaciones sanitarias"], ["images/galeria/hanan-5.webp", "Instalaciones eléctricas"], ["images/galeria/hanan-6.webp", "Gas"], ["images/galeria/hanan-7.webp", "Instalaciones mecánicas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-hanan.webp" alt="Modelo BIM: Edificio Hanan" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio Hanan</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelo multidisciplinario de un edificio multifamiliar, coordinado por especialidad.</p>
-        <div class="tags"><span>Vivienda</span><span>Modelo federado</span><span>MEP</span><span>2022 – 2023</span></div>
-        <button type="button" class="project-card__more">Ver 7 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/style-1.webp", "Modelo federado"], ["images/galeria/style-2.webp", "Estructuras"], ["images/galeria/style-3.webp", "Arquitectura"], ["images/galeria/style-4.webp", "Instalaciones sanitarias"], ["images/galeria/style-5.webp", "Gas"], ["images/galeria/style-6.webp", "Protección contra incendios"], ["images/galeria/style-7.webp", "Alimentadores eléctricos"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-style.webp" alt="Modelo BIM: Edificio Style" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio Style</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Edificio de gran altura con modelos coordinados de arquitectura, estructuras y MEP.</p>
-        <div class="tags"><span>Edificaciones</span><span>Gran altura</span><span>MEP</span><span>2023</span></div>
-        <button type="button" class="project-card__more">Ver 7 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/chamberi-1.webp", "Modelo federado"], ["images/galeria/chamberi-2.webp", "Estructuras"], ["images/galeria/chamberi-3.webp", "Arquitectura"], ["images/galeria/chamberi-4.webp", "Instalaciones sanitarias"], ["images/galeria/chamberi-5.webp", "Instalaciones eléctricas"], ["images/galeria/chamberi-6.webp", "Protección contra incendios"], ["images/galeria/chamberi-7.webp", "Instalaciones mecánicas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-chamberi.webp" alt="Modelo BIM: Edificio Chamberí 145" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio Chamberí 145</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Coordinación multidisciplinaria de un edificio multifamiliar con sótanos.</p>
-        <div class="tags"><span>Vivienda</span><span>Coordinación BIM</span><span>Sótanos</span><span>2024</span></div>
-        <button type="button" class="project-card__more">Ver 7 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/mpardo-1.webp", "Modelo federado"], ["images/galeria/mpardo-2.webp", "Estructuras"], ["images/galeria/mpardo-3.webp", "Arquitectura"], ["images/galeria/mpardo-4.webp", "Instalaciones sanitarias"], ["images/galeria/mpardo-5.webp", "Protección contra incendios"], ["images/galeria/mpardo-6.webp", "Gas"], ["images/galeria/mpardo-7.webp", "Instalaciones eléctricas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-mpardo.webp" alt="Modelo BIM: Edificio M. Pardo" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio M. Pardo</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Torre con sótanos: modelos de arquitectura, estructuras y MEP reunidos en un modelo federado.</p>
-        <div class="tags"><span>Edificaciones</span><span>Modelo federado</span><span>Sótanos</span></div>
-        <button type="button" class="project-card__more">Ver 7 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/patriotas-1.webp", "Modelo federado"], ["images/galeria/patriotas-2.webp", "Arquitectura"], ["images/galeria/patriotas-3.webp", "Protección contra incendios"], ["images/galeria/patriotas-4.webp", "Vista opuesta"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-patriotas.webp" alt="Modelo BIM: Edificio Patriotas" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio Patriotas</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Torre residencial con sótanos: modelos de arquitectura, estructuras y MEP reunidos en un modelo federado.</p>
-        <div class="tags"><span>Vivienda</span><span>Modelo federado</span><span>Sótanos</span></div>
-        <button type="button" class="project-card__more">Ver 4 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/nacionesunidas-1.webp", "Modelo federado"], ["images/galeria/nacionesunidas-2.webp", "Estructuras"], ["images/galeria/nacionesunidas-3.webp", "Arquitectura"], ["images/galeria/nacionesunidas-4.webp", "Instalaciones sanitarias"], ["images/galeria/nacionesunidas-5.webp", "Gas"], ["images/galeria/nacionesunidas-6.webp", "Protección contra incendios"], ["images/galeria/nacionesunidas-7.webp", "Instalaciones mecánicas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-nacionesunidas.webp" alt="Modelo BIM: Edificio Naciones Unidas" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio Naciones Unidas</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelo federado de arquitectura, estructuras y MEP, con cada especialidad en su propio modelo.</p>
-        <div class="tags"><span>Edificaciones</span><span>Modelo federado</span><span>MEP</span></div>
-        <button type="button" class="project-card__more">Ver 7 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/barrenechea-1.webp", "Modelo federado"], ["images/galeria/barrenechea-2.webp", "Estructuras"], ["images/galeria/barrenechea-3.webp", "Arquitectura"], ["images/galeria/barrenechea-4.webp", "Instalaciones sanitarias"], ["images/galeria/barrenechea-5.webp", "Protección contra incendios"], ["images/galeria/barrenechea-6.webp", "Instalaciones eléctricas"], ["images/galeria/barrenechea-7.webp", "Vista posterior"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-barrenechea.webp" alt="Modelo BIM: Edificio Barrenechea" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio Barrenechea</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Edificio escalonado con sótanos: integración de los modelos de arquitectura, estructuras y MEP.</p>
-        <div class="tags"><span>Edificaciones</span><span>Modelo federado</span><span>Sótanos</span></div>
-        <button type="button" class="project-card__more">Ver 7 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/familytoo-1.webp", "Modelo federado"], ["images/galeria/familytoo-2.webp", "Estructuras"], ["images/galeria/familytoo-3.webp", "Arquitectura"], ["images/galeria/familytoo-4.webp", "Instalaciones sanitarias"], ["images/galeria/familytoo-5.webp", "Gas"], ["images/galeria/familytoo-6.webp", "Vista posterior"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-familytoo.webp" alt="Modelo BIM: Edificio Family Too" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio Family Too</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Torre residencial con modelos separados de arquitectura, estructuras y MEP, reunidos en un modelo federado.</p>
-        <div class="tags"><span>Vivienda</span><span>Modelo federado</span><span>MEP</span></div>
-        <button type="button" class="project-card__more">Ver 6 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/oneplace-1.webp", "Estructuras e instalaciones"], ["images/galeria/oneplace-2.webp", "Instalaciones eléctricas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-oneplace.webp" alt="Modelo BIM: Edificio One Place" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio One Place</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Torre con sótanos: modelo estructural integrado con los sistemas eléctrico y de gas.</p>
-        <div class="tags"><span>Edificaciones</span><span>Estructuras</span><span>MEP</span><span>Sótanos</span></div>
-        <button type="button" class="project-card__more">Ver 2 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/bolognesi-1.webp", "Modelo federado"], ["images/galeria/bolognesi-2.webp", "Estructuras"], ["images/galeria/bolognesi-3.webp", "Arquitectura"], ["images/galeria/bolognesi-4.webp", "Instalaciones sanitarias"], ["images/galeria/bolognesi-5.webp", "Protección contra incendios"], ["images/galeria/bolognesi-6.webp", "Alimentadores eléctricos"], ["images/galeria/bolognesi-7.webp", "Instalaciones mecánicas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-bolognesi.webp" alt="Modelo BIM: Edificio Bolognesi 472" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio Bolognesi 472</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelo federado de los niveles entregados, con los sistemas MEP coordinados con la estructura.</p>
-        <div class="tags"><span>Edificaciones</span><span>Modelo federado</span><span>MEP</span><span>2023</span></div>
-        <button type="button" class="project-card__more">Ver 7 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/quinones-1.webp", "Modelo federado"], ["images/galeria/quinones-2.webp", "Estructuras"], ["images/galeria/quinones-3.webp", "Arquitectura"], ["images/galeria/quinones-4.webp", "Instalaciones sanitarias"], ["images/galeria/quinones-5.webp", "Protección contra incendios"], ["images/galeria/quinones-6.webp", "Instalaciones mecánicas"], ["images/galeria/quinones-7.webp", "Gas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-quinones.webp" alt="Modelo BIM: Edificio Quiñones" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio Quiñones</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelos de los niveles inferiores, con arquitectura, estructuras y sistemas MEP integrados.</p>
-        <div class="tags"><span>Edificaciones</span><span>Modelo federado</span><span>MEP</span></div>
-        <button type="button" class="project-card__more">Ver 7 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/lanceros-1.webp", "Estructuras"], ["images/galeria/lanceros-2.webp", "Arquitectura"], ["images/galeria/lanceros-3.webp", "Protección contra incendios"], ["images/galeria/lanceros-4.webp", "Gas"], ["images/galeria/lanceros-5.webp", "Instalaciones mecánicas"], ["images/galeria/lanceros-6.webp", "Iluminación"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-lanceros.webp" alt="Modelo BIM: Edificio Lanceros" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio Lanceros</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelos por disciplina: estructura de los niveles inferiores, arquitectura y sistemas MEP.</p>
-        <div class="tags"><span>Edificaciones</span><span>Estructuras</span><span>MEP</span></div>
-        <button type="button" class="project-card__more">Ver 6 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/lateral-1.webp", "Arquitectura e instalaciones"], ["images/galeria/lateral-2.webp", "Vista posterior"], ["images/galeria/lateral-3.webp", "Protección contra incendios"], ["images/galeria/lateral-4.webp", "Gas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-lateral.webp" alt="Modelo BIM: Edificio Lateral – Jorge Chávez" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Edificio Lateral – Jorge Chávez</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Edificio en esquina: modelo de arquitectura integrado con los sistemas de gas y contra incendios.</p>
-        <div class="tags"><span>Edificaciones</span><span>Arquitectura</span><span>MEP</span></div>
-        <button type="button" class="project-card__more">Ver 4 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/comas-1.webp", "Modelo estructural integrado"], ["images/galeria/comas-2.webp", "Frente de trabajo 1A"], ["images/galeria/comas-3.webp", "Frente de trabajo 1B"], ["images/galeria/comas-4.webp", "Frente de trabajo 1C"], ["images/galeria/comas-5.webp", "Vista posterior"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-comas.webp" alt="Modelo BIM: Centro Comercial Comas" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Centro Comercial Comas</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelo estructural del centro comercial, dividido por frentes de trabajo.</p>
-        <div class="tags"><span>Comercio</span><span>Estructuras</span><span>Frentes de trabajo</span></div>
-        <button type="button" class="project-card__more">Ver 5 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/crosland-1.webp", "Modelo federado"], ["images/galeria/crosland-2.webp", "Estructuras"], ["images/galeria/crosland-3.webp", "Arquitectura"], ["images/galeria/crosland-4.webp", "Instalaciones sanitarias"], ["images/galeria/crosland-5.webp", "Instalaciones mecánicas"], ["images/galeria/crosland-6.webp", "Gas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-crosland.webp" alt="Modelo BIM: Casa en ladera – Crosland D1" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Casa en ladera – Crosland D1</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Integración de la edificación con el modelo del terreno y sus sistemas MEP.</p>
-        <div class="tags"><span>Vivienda</span><span>Topografía</span><span>MEP</span><span>2024</span></div>
-        <button type="button" class="project-card__more">Ver 6 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/santarafaela-1.webp", "Modelo federado"], ["images/galeria/santarafaela-2.webp", "Estructuras"], ["images/galeria/santarafaela-3.webp", "Arquitectura"], ["images/galeria/santarafaela-4.webp", "Instalaciones sanitarias"], ["images/galeria/santarafaela-5.webp", "Instalaciones eléctricas"], ["images/galeria/santarafaela-6.webp", "Protección contra incendios"], ["images/galeria/santarafaela-7.webp", "Instalaciones mecánicas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-santarafaela.webp" alt="Modelo BIM: Santa Rafaela" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Santa Rafaela</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelo unificado de arquitectura, estructuras y MEP.</p>
-        <div class="tags"><span>Edificaciones</span><span>Modelo federado</span><span>MEP</span><span>2024</span></div>
-        <button type="button" class="project-card__more">Ver 7 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/templocali-1.webp", "Modelo federado"], ["images/galeria/templocali-2.webp", "Arquitectura exterior"], ["images/galeria/templocali-3.webp", "Redes eléctricas"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-templocali.webp" alt="Modelo BIM: Templo de Cali – obras exteriores" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Templo de Cali – obras exteriores</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Modelado del cerco perimétrico, pavimentos, accesos y redes exteriores de servicios.</p>
-        <div class="tags"><span>Obras exteriores</span><span>Redes</span><span>Modelado BIM</span></div>
-        <button type="button" class="project-card__more">Ver 3 imágenes</button>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="educacion">
-      <div class="project-card__header">
-        <h3>CIT &mdash; Universidad de Lima</h3>
-      </div>
-      <div class="project-card__body">
-        <p>Centro de Innovaci&oacute;n Tecnol&oacute;gica. Generaci&oacute;n de entregables Asbuilt &aacute;rea MEP con metodolog&iacute;a VDC, planos sketch desde Revit para liberaci&oacute;n de sectores en obra y par&aacute;metros de Facility Management.</p>
-        <div class="tags"><span>VDC</span><span>MEP</span><span>Facility Management</span><span>Asbuilt</span></div>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="edificaciones" data-gallery='[["images/galeria/menores-1.webp", "Edificio Carmen Tacuri"], ["images/galeria/menores-2.webp", "Carmen Tacuri: estructuras"], ["images/galeria/menores-3.webp", "Vivienda unifamiliar"], ["images/galeria/menores-4.webp", "Jazmín – Puruchuca"], ["images/galeria/menores-5.webp", "Puruchuca H-8"], ["images/galeria/menores-6.webp", "Amparo – Cusco"], ["images/galeria/menores-7.webp", "Puruchuco"], ["images/galeria/menores-8.webp", "Buzones eléctricos"]]'>
-      <div class="project-card__header project-card__header--img">
-        <img src="images/proy-menores.webp" alt="Modelo BIM: Proyectos de menor escala" loading="lazy" decoding="async" width="1200" height="675">
-        <h3>Proyectos de menor escala</h3>
-      </div>
-      <div class="project-card__body">
-        <p class="project-card__author">Experiencia de Samuel Melendez</p>
-        <p>Viviendas, edificios pequeños y trabajos puntuales de modelado y coordinación BIM.</p>
-        <div class="tags"><span>Vivienda</span><span>Modelado BIM</span><span>Coordinación BIM</span></div>
-        <button type="button" class="project-card__more">Ver 8 imágenes</button>
-      </div>
-    </article>
-
-  </div>
-  <div class="projects__more"><button type="button" class="btn btn--ghost" id="projectsMore" hidden>Ver más proyectos</button></div>
+  <ul class="proyectos" id="projectsGrid">
+    <li class="proyecto" data-cat="edificaciones">
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Multifamiliar Alfonso Su&aacute;rez"><img src="images/proy-alfonso.webp" alt="Modelo BIM seccionado del edificio multifamiliar Alfonso Su&aacute;rez" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Multifamiliar Alfonso Su&aacute;rez</h3>
+      <p>Dise&ntilde;o de arquitectura, estructura e instalaciones en LOD 300. Emisi&oacute;n de planos para construcci&oacute;n, metrados y cronograma de obra.</p>
+      <p class="dato">Vivienda, LOD 300, Planos, Metrados, Cronograma</p>
+    </li>
+    <li class="proyecto" data-cat="mineria">
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Planta de Beneficio, Circuito HPGR"><img src="images/proy-hpgr.webp" alt="Modelo BIM federado de una planta de beneficio con circuito HPGR" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Planta de Beneficio, Circuito HPGR</h3>
+      <p>Coordinaci&oacute;n del modelo BIM de una planta de beneficio con circuito HPGR: obras civiles, estructuras met&aacute;licas, bandejas el&eacute;ctricas, tuber&iacute;as y equipos mec&aacute;nicos. Georreferenciaci&oacute;n e integraci&oacute;n de los edificios de zarandas, HPGR y silos en un modelo federado para revisi&oacute;n de interferencias.</p>
+      <p class="dato">Miner&iacute;a, Modelo federado, Georreferenciaci&oacute;n, Interferencias</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+    </li>
+    <li class="proyecto" data-cat="salud" data-gallery='[["images/galeria/clinica-1.webp", "Modelo de coordinación"], ["images/galeria/clinica-2.webp", "Redes MEP por piso"], ["images/galeria/clinica-3.webp", "Red de conduits"], ["images/galeria/clinica-4.webp", "Detalle de recorrido de conduits"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Cl&iacute;nica Internacional, Sede San Borja"><img src="images/proy-clinica.webp" alt="Modelo BIM de instalaciones MEP de la Cl&iacute;nica Internacional" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Cl&iacute;nica Internacional, Sede San Borja</h3>
+      <p>Modelado y coordinaci&oacute;n BIM-MEP para infraestructura hospitalaria privada en Lima. Entregables: planos de construcci&oacute;n, modelo Asbuilt, metrados y par&aacute;metros COBie.</p>
+      <p class="dato">Coordinaci&oacute;n BIM, MEP, LOD 400, Asbuilt</p>
+      <p class="dato autor">Experiencia de Jeans Suarez y Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 4 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/highliving-1.webp", "Modelo federado"], ["images/galeria/highliving-2.webp", "Estructuras"], ["images/galeria/highliving-3.webp", "Arquitectura"], ["images/galeria/highliving-4.webp", "Instalaciones sanitarias"], ["images/galeria/highliving-5.webp", "Gas"], ["images/galeria/highliving-6.webp", "Protección contra incendios"], ["images/galeria/highliving-7.webp", "Instalaciones eléctricas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio High Living"><img src="images/proy-highliving.webp" alt="Modelo BIM: Edificio High Living" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio High Living</h3>
+      <p>Integración de los modelos de arquitectura, estructuras y MEP, con seguimiento del modelo durante la construcción.</p>
+      <p class="dato">Edificaciones, Modelo federado, MEP, 2022 – 2023</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 7 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="mineria" data-gallery='[["images/galeria/flotacion2l-1.webp", "Modelo integrado"], ["images/galeria/flotacion2l-2.webp", "Detalle de plataformas y equipos"], ["images/galeria/flotacion2l-3.webp", "Celdas de flotación"], ["images/galeria/flotacion2l-4.webp", "Recorrido general de tuberías"], ["images/galeria/flotacion2l-5.webp", "Vista posterior de la planta"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Planta de Flotaci&oacute;n, Dos L&iacute;neas"><img src="images/proy-flotacion2l.webp" alt="Modelo BIM de una planta de flotaci&oacute;n de dos l&iacute;neas" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Planta de Flotaci&oacute;n, Dos L&iacute;neas</h3>
+      <p>Modelado BIM de una planta de flotaci&oacute;n de dos l&iacute;neas: tuber&iacute;as de proceso, equipos principales, plataformas y estructuras met&aacute;licas. Compatibilizaci&oacute;n entre disciplinas para la integraci&oacute;n del modelo y detecci&oacute;n temprana de interferencias.</p>
+      <p class="dato">Miner&iacute;a, Modelado BIM, Interferencias, Tuber&iacute;as de proceso</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 5 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="educacion" data-gallery='[["images/galeria/labrea-1.webp", "Modelo del colegio"], ["images/galeria/labrea-2.webp", "Patio principal"], ["images/galeria/labrea-3.webp", "Pabellón de aulas"], ["images/galeria/labrea-4.webp", "Interior de aula"], ["images/galeria/labrea-5.webp", "Losa deportiva techada"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Colegio IE La Brea"><img src="images/proy-labrea.webp" alt="Modelo BIM del Colegio IE La Brea" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Colegio IE La Brea</h3>
+      <p>Coordinaci&oacute;n BIM general en obra. Control del modelo, gesti&oacute;n de RDIs, reportes de avance 4D y 5D, reuniones ICE para resoluci&oacute;n de incompatibilidades y par&aacute;metros COBie de mobiliario.</p>
+      <p class="dato">Coordinaci&oacute;n BIM, 4D, 5D, RDIs, COBie</p>
+      <p class="dato autor">Experiencia de Jeans Suarez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 5 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/alborada-1.webp", "Modelo federado"], ["images/galeria/alborada-2.webp", "Vista posterior"], ["images/galeria/alborada-3.webp", "Vista lateral"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Conjunto Residencial Alborada"><img src="images/proy-alborada.webp" alt="Modelo BIM: Conjunto Residencial Alborada" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Conjunto Residencial Alborada</h3>
+      <p>Integración de 27 modelos de arquitectura, estructuras y MEP, organizados por edificio y áreas comunes.</p>
+      <p class="dato">Vivienda, 27 modelos, Modelo federado, 2023</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 3 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="infraestructura" data-gallery='[["images/galeria/santander-1.webp", "Vista general de la terminal"], ["images/galeria/santander-2.webp", "Accesos y edificaciones"], ["images/galeria/santander-3.webp", "Estacionamiento y circulación"], ["images/galeria/santander-4.webp", "Detalle del modelo"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Puerto de Santander"><img src="images/proy-santander.webp" alt="Modelo BIM de la terminal portuaria de Santander" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Puerto de Santander</h3>
+      <p>Modelado 3D de terminal portuaria a partir de nube de puntos, con levantamiento del estado existente como base para el dise&ntilde;o.</p>
+      <p class="dato">Portuario, Nube de puntos, LOD 300, Modelado 3D</p>
+      <p class="dato autor">Experiencia de Jeans Suarez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 4 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/hotelnasca-1.webp", "Modelo federado"], ["images/galeria/hotelnasca-2.webp", "Estructura existente"], ["images/galeria/hotelnasca-3.webp", "Estructura nueva"], ["images/galeria/hotelnasca-4.webp", "Arquitectura nueva"], ["images/galeria/hotelnasca-5.webp", "Instalaciones sanitarias"], ["images/galeria/hotelnasca-6.webp", "Protección contra incendios"], ["images/galeria/hotelnasca-7.webp", "Instalaciones mecánicas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Hotel Nasca"><img src="images/proy-hotelnasca.webp" alt="Modelo BIM: Hotel Nasca" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Hotel Nasca</h3>
+      <p>Remodelación y ampliación por fases: modelos separados de lo existente y lo nuevo, integrados con los sistemas MEP.</p>
+      <p class="dato">Hotelería, Remodelación, MEP, 2023</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 7 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones">
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Casa Playa Fortaleza"><img src="images/proy-fortaleza.webp" alt="Render del proyecto de vivienda Casa Playa Fortaleza" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Casa Playa Fortaleza</h3>
+      <p>Dise&ntilde;o de arquitectura, estructura e instalaciones en LOD 300. Emisi&oacute;n de planos para construcci&oacute;n, metrados y cronograma de obra.</p>
+      <p class="dato">Vivienda, LOD 300, Planos, Metrados, Cronograma</p>
+    </li>
+    <li class="proyecto" data-cat="mineria" data-gallery='[["images/galeria/marcona-1.webp", "Faja transportadora"], ["images/galeria/marcona-2.webp", "Torres de transferencia y fajas"], ["images/galeria/marcona-3.webp", "Equipos mecánicos"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: 3.&ordf; L&iacute;nea de Producci&oacute;n, Planta de Beneficio y Muelle"><img src="images/proy-marcona.webp" alt="Modelo BIM de la planta de beneficio y muelle de embarque, Marcona" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>3.&ordf; L&iacute;nea de Producci&oacute;n, Planta de Beneficio y Muelle</h3>
+      <p>Modelado 3D LOD 500 de planta concentradora y muelle de embarque. Revisi&oacute;n de interferencias, gesti&oacute;n de RFIs, metrados, control de avance BIM y entregables contractuales.</p>
+      <p class="dato">Infraestructura, LOD 500, Interferencias, RFIs, Metrados</p>
+      <p class="dato autor">Experiencia de Jeans Suarez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 3 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="salud" data-gallery='[["images/galeria/pomabamba-1.webp", "Modelo del hospital"], ["images/galeria/pomabamba-2.webp", "Redes MEP"], ["images/galeria/pomabamba-3.webp", "Recorrido de bandejas y conduits"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Hospital de Apoyo Pomabamba"><img src="images/proy-pomabamba.webp" alt="Modelo BIM coordinado del Hospital de Apoyo Pomabamba" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Hospital de Apoyo Pomabamba</h3>
+      <p>Coordinaci&oacute;n BIM-MEP en proyecto de salud de alta complejidad. Gesti&oacute;n de planos de construcci&oacute;n, modelo y planos Asbuilt, metrados y par&aacute;metros COBie para operaci&oacute;n y mantenimiento.</p>
+      <p class="dato">Coordinaci&oacute;n BIM, MEP, COBie, Asbuilt</p>
+      <p class="dato autor">Experiencia de Jeans Suarez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 3 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="energia">
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Central Nuclear Vandell&oacute;s"><img src="images/proy-vandellos.webp" alt="Modelo BIM de edificaciones de la central nuclear de Vandell&oacute;s" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Central Nuclear Vandell&oacute;s</h3>
+      <p>Modelado de edificaciones de la central en latencia, con generaci&oacute;n de planos y metrados a partir del modelo.</p>
+      <p class="dato">Energ&iacute;a, LOD 300, Modelado, Metrados</p>
+      <p class="dato autor">Experiencia de Jeans Suarez</p>
+    </li>
+    <li class="proyecto" data-cat="educacion" data-gallery='[["images/galeria/mparado-1.webp", "Modelo del colegio"], ["images/galeria/mparado-2.webp", "Redes de servicios"], ["images/galeria/mparado-3.webp", "Detalle MEP"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: 5 Colegios, Paquete 9 ARCC, Chiclayo"><img src="images/proy-mparado.webp" alt="Modelo BIM de uno de los colegios del Paquete 9 ARCC, Chiclayo" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>5 Colegios, Paquete 9 ARCC, Chiclayo</h3>
+      <p>Modelado y coordinaci&oacute;n BIM en 5 colegios para el programa ARCC. Modelos Asbuilt LOD 400, planos, metrados, par&aacute;metros COBie y coordinaci&oacute;n con proyectistas en reuniones ICE.</p>
+      <p class="dato">Modelado BIM, LOD 400, Metrados, COBie, ARCC</p>
+      <p class="dato autor">Experiencia de Jeans Suarez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 3 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones">
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Multifamiliar Sunset Golf"><img src="images/proy-sunsetgolf.webp" alt="Modelo BIM del edificio multifamiliar Sunset Golf" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Multifamiliar Sunset Golf</h3>
+      <p>Modelado 3D y coordinaci&oacute;n BIM para un edificio multifamiliar de m&aacute;s de 6000 m&sup2;, integrando arquitectura, estructuras, MEP y topograf&iacute;a en Revit. Detecci&oacute;n de interferencias, validaci&oacute;n de criterios de dise&ntilde;o y extracci&oacute;n de metrados de movimiento de tierras.</p>
+      <p class="dato">Vivienda, Coordinaci&oacute;n BIM, Revit, Interferencias, Metrados</p>
+    </li>
+    <li class="proyecto" data-cat="educacion">
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: 9 Colegios, Paquete 5 ARCC, Lima"><img src="images/proy-9colegios.webp" alt="Modelo BIM de uno de los colegios del Paquete 5 ARCC, Lima" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>9 Colegios, Paquete 5 ARCC, Lima</h3>
+      <p>Modelado BIM y movimiento de tierras para el Paquete 5 de Escuelas Bicentenario (ARCC) en Lima, que comprende 9 instituciones educativas. Plataformado y modelado 3D de excavaciones y rellenos en Revit, integrado con Civil 3D para el c&aacute;lculo y validaci&oacute;n de metrados.</p>
+      <p class="dato">Educaci&oacute;n, ARCC, Movimiento de tierras, Civil 3D, Metrados</p>
+    </li>
+    <li class="proyecto" data-cat="mineria" data-gallery='[["images/galeria/flotacionauto-1.webp", "Modelo integrado"], ["images/galeria/flotacionauto-2.webp", "Celdas de flotación y canaleta"], ["images/galeria/flotacionauto-3.webp", "Estructura de soporte de equipos"], ["images/galeria/flotacionauto-4.webp", "Rack de tuberías"], ["images/galeria/flotacionauto-5.webp", "Bandejas portacables"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Planta de Flotaci&oacute;n Automatizada"><img src="images/proy-flotacionauto.webp" alt="Modelo BIM de una l&iacute;nea de planta de flotaci&oacute;n automatizada" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Planta de Flotaci&oacute;n Automatizada</h3>
+      <p>Modelado BIM de una l&iacute;nea de planta de flotaci&oacute;n automatizada, con el sistema integral de tuber&iacute;as de proceso, equipos electromec&aacute;nicos y estructuras de soporte. Coordinaci&oacute;n multidisciplinaria orientada a la constructibilidad.</p>
+      <p class="dato">Miner&iacute;a, Automatizaci&oacute;n, Modelado BIM, Constructibilidad</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 5 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="infraestructura" data-gallery='[["images/galeria/salaselectricas-1.webp", "Nube de puntos"], ["images/galeria/salaselectricas-2.webp", "Modelo BIM"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Salas El&eacute;ctricas de Aeropuerto (Asbuilt)"><img src="images/proy-salaselectricas.webp" alt="Nube de puntos de salas el&eacute;ctricas de un aeropuerto para modelado Asbuilt" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Salas El&eacute;ctricas de Aeropuerto (Asbuilt)</h3>
+      <p>Modelado BIM Asbuilt de salas el&eacute;ctricas a partir de nube de puntos y ortofotograf&iacute;as, para documentaci&oacute;n, operaci&oacute;n y mantenimiento de la infraestructura aeroportuaria.</p>
+      <p class="dato">Aeroportuario, Nube de puntos, Asbuilt, Alta precisi&oacute;n</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 2 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="mineria">
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: T&uacute;nel para Fajas Transportadoras"><img src="images/proy-tunelfajas.webp" alt="Modelo BIM de un t&uacute;nel para fajas transportadoras en una operaci&oacute;n minera" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>T&uacute;nel para Fajas Transportadoras</h3>
+      <p>Modelado BIM de un t&uacute;nel para fajas transportadoras en una operaci&oacute;n minera: concreto armado, cimentaciones y componentes estructurales para la integraci&oacute;n del sistema de transporte de mineral.</p>
+      <p class="dato">Miner&iacute;a, Modelado BIM, Concreto armado, Transporte de mineral</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+    </li>
+    <li class="proyecto" data-cat="educacion" data-gallery='[["images/galeria/santalucia-1.webp", "Conjunto de edificios"], ["images/galeria/santalucia-2.webp", "Estructura del polideportivo"], ["images/galeria/santalucia-3.webp", "Nave de estructura metálica"], ["images/galeria/santalucia-4.webp", "Pabellón de tres pisos"], ["images/galeria/santalucia-5.webp", "Pabellón escalonado"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Colegio Santa Lucía"><img src="images/proy-santalucia.webp" alt="Modelo BIM: Colegio Santa Lucía" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Colegio Santa Lucía</h3>
+      <p>Modelos estructurales de concreto y acero de los edificios del colegio, integrados en coordenadas compartidas.</p>
+      <p class="dato">Educación, Estructuras, Coordinación BIM</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 5 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="educacion">
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Colegio José Olaya"><img src="images/proy-joseolaya.webp" alt="Modelo BIM: Colegio José Olaya" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Colegio José Olaya</h3>
+      <p>Modelo estructural del campus: pabellones de aulas, estructura de techos y cerco perimétrico.</p>
+      <p class="dato">Educación, Estructuras, Modelado BIM</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+    </li>
+    <li class="proyecto" data-cat="educacion" data-gallery='[["images/galeria/utec-1.webp", "Estructuras"], ["images/galeria/utec-2.webp", "Aulas"], ["images/galeria/utec-3.webp", "Instalaciones mecánicas"], ["images/galeria/utec-4.webp", "Instalaciones eléctricas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: UTEC"><img src="images/proy-utec.webp" alt="Modelo BIM: UTEC" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>UTEC</h3>
+      <p>Modelos por disciplina de un proyecto universitario: estructuras, aulas y sistemas MEP.</p>
+      <p class="dato">Educación, Estructuras, MEP</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 4 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/hanan-1.webp", "Modelo federado"], ["images/galeria/hanan-2.webp", "Estructuras"], ["images/galeria/hanan-3.webp", "Arquitectura"], ["images/galeria/hanan-4.webp", "Instalaciones sanitarias"], ["images/galeria/hanan-5.webp", "Instalaciones eléctricas"], ["images/galeria/hanan-6.webp", "Gas"], ["images/galeria/hanan-7.webp", "Instalaciones mecánicas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio Hanan"><img src="images/proy-hanan.webp" alt="Modelo BIM: Edificio Hanan" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio Hanan</h3>
+      <p>Modelo multidisciplinario de un edificio multifamiliar, coordinado por especialidad.</p>
+      <p class="dato">Vivienda, Modelo federado, MEP, 2022 – 2023</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 7 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/style-1.webp", "Modelo federado"], ["images/galeria/style-2.webp", "Estructuras"], ["images/galeria/style-3.webp", "Arquitectura"], ["images/galeria/style-4.webp", "Instalaciones sanitarias"], ["images/galeria/style-5.webp", "Gas"], ["images/galeria/style-6.webp", "Protección contra incendios"], ["images/galeria/style-7.webp", "Alimentadores eléctricos"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio Style"><img src="images/proy-style.webp" alt="Modelo BIM: Edificio Style" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio Style</h3>
+      <p>Edificio de gran altura con modelos coordinados de arquitectura, estructuras y MEP.</p>
+      <p class="dato">Edificaciones, Gran altura, MEP, 2023</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 7 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/chamberi-1.webp", "Modelo federado"], ["images/galeria/chamberi-2.webp", "Estructuras"], ["images/galeria/chamberi-3.webp", "Arquitectura"], ["images/galeria/chamberi-4.webp", "Instalaciones sanitarias"], ["images/galeria/chamberi-5.webp", "Instalaciones eléctricas"], ["images/galeria/chamberi-6.webp", "Protección contra incendios"], ["images/galeria/chamberi-7.webp", "Instalaciones mecánicas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio Chamberí 145"><img src="images/proy-chamberi.webp" alt="Modelo BIM: Edificio Chamberí 145" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio Chamberí 145</h3>
+      <p>Coordinación multidisciplinaria de un edificio multifamiliar con sótanos.</p>
+      <p class="dato">Vivienda, Coordinación BIM, Sótanos, 2024</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 7 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/mpardo-1.webp", "Modelo federado"], ["images/galeria/mpardo-2.webp", "Estructuras"], ["images/galeria/mpardo-3.webp", "Arquitectura"], ["images/galeria/mpardo-4.webp", "Instalaciones sanitarias"], ["images/galeria/mpardo-5.webp", "Protección contra incendios"], ["images/galeria/mpardo-6.webp", "Gas"], ["images/galeria/mpardo-7.webp", "Instalaciones eléctricas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio M. Pardo"><img src="images/proy-mpardo.webp" alt="Modelo BIM: Edificio M. Pardo" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio M. Pardo</h3>
+      <p>Torre con sótanos: modelos de arquitectura, estructuras y MEP reunidos en un modelo federado.</p>
+      <p class="dato">Edificaciones, Modelo federado, Sótanos</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 7 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/patriotas-1.webp", "Modelo federado"], ["images/galeria/patriotas-2.webp", "Arquitectura"], ["images/galeria/patriotas-3.webp", "Protección contra incendios"], ["images/galeria/patriotas-4.webp", "Vista opuesta"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio Patriotas"><img src="images/proy-patriotas.webp" alt="Modelo BIM: Edificio Patriotas" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio Patriotas</h3>
+      <p>Torre residencial con sótanos: modelos de arquitectura, estructuras y MEP reunidos en un modelo federado.</p>
+      <p class="dato">Vivienda, Modelo federado, Sótanos</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 4 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/nacionesunidas-1.webp", "Modelo federado"], ["images/galeria/nacionesunidas-2.webp", "Estructuras"], ["images/galeria/nacionesunidas-3.webp", "Arquitectura"], ["images/galeria/nacionesunidas-4.webp", "Instalaciones sanitarias"], ["images/galeria/nacionesunidas-5.webp", "Gas"], ["images/galeria/nacionesunidas-6.webp", "Protección contra incendios"], ["images/galeria/nacionesunidas-7.webp", "Instalaciones mecánicas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio Naciones Unidas"><img src="images/proy-nacionesunidas.webp" alt="Modelo BIM: Edificio Naciones Unidas" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio Naciones Unidas</h3>
+      <p>Modelo federado de arquitectura, estructuras y MEP, con cada especialidad en su propio modelo.</p>
+      <p class="dato">Edificaciones, Modelo federado, MEP</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 7 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/barrenechea-1.webp", "Modelo federado"], ["images/galeria/barrenechea-2.webp", "Estructuras"], ["images/galeria/barrenechea-3.webp", "Arquitectura"], ["images/galeria/barrenechea-4.webp", "Instalaciones sanitarias"], ["images/galeria/barrenechea-5.webp", "Protección contra incendios"], ["images/galeria/barrenechea-6.webp", "Instalaciones eléctricas"], ["images/galeria/barrenechea-7.webp", "Vista posterior"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio Barrenechea"><img src="images/proy-barrenechea.webp" alt="Modelo BIM: Edificio Barrenechea" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio Barrenechea</h3>
+      <p>Edificio escalonado con sótanos: integración de los modelos de arquitectura, estructuras y MEP.</p>
+      <p class="dato">Edificaciones, Modelo federado, Sótanos</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 7 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/familytoo-1.webp", "Modelo federado"], ["images/galeria/familytoo-2.webp", "Estructuras"], ["images/galeria/familytoo-3.webp", "Arquitectura"], ["images/galeria/familytoo-4.webp", "Instalaciones sanitarias"], ["images/galeria/familytoo-5.webp", "Gas"], ["images/galeria/familytoo-6.webp", "Vista posterior"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio Family Too"><img src="images/proy-familytoo.webp" alt="Modelo BIM: Edificio Family Too" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio Family Too</h3>
+      <p>Torre residencial con modelos separados de arquitectura, estructuras y MEP, reunidos en un modelo federado.</p>
+      <p class="dato">Vivienda, Modelo federado, MEP</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 6 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/oneplace-1.webp", "Estructuras e instalaciones"], ["images/galeria/oneplace-2.webp", "Instalaciones eléctricas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio One Place"><img src="images/proy-oneplace.webp" alt="Modelo BIM: Edificio One Place" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio One Place</h3>
+      <p>Torre con sótanos: modelo estructural integrado con los sistemas eléctrico y de gas.</p>
+      <p class="dato">Edificaciones, Estructuras, MEP, Sótanos</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 2 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/bolognesi-1.webp", "Modelo federado"], ["images/galeria/bolognesi-2.webp", "Estructuras"], ["images/galeria/bolognesi-3.webp", "Arquitectura"], ["images/galeria/bolognesi-4.webp", "Instalaciones sanitarias"], ["images/galeria/bolognesi-5.webp", "Protección contra incendios"], ["images/galeria/bolognesi-6.webp", "Alimentadores eléctricos"], ["images/galeria/bolognesi-7.webp", "Instalaciones mecánicas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio Bolognesi 472"><img src="images/proy-bolognesi.webp" alt="Modelo BIM: Edificio Bolognesi 472" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio Bolognesi 472</h3>
+      <p>Modelo federado de los niveles entregados, con los sistemas MEP coordinados con la estructura.</p>
+      <p class="dato">Edificaciones, Modelo federado, MEP, 2023</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 7 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/quinones-1.webp", "Modelo federado"], ["images/galeria/quinones-2.webp", "Estructuras"], ["images/galeria/quinones-3.webp", "Arquitectura"], ["images/galeria/quinones-4.webp", "Instalaciones sanitarias"], ["images/galeria/quinones-5.webp", "Protección contra incendios"], ["images/galeria/quinones-6.webp", "Instalaciones mecánicas"], ["images/galeria/quinones-7.webp", "Gas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio Quiñones"><img src="images/proy-quinones.webp" alt="Modelo BIM: Edificio Quiñones" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio Quiñones</h3>
+      <p>Modelos de los niveles inferiores, con arquitectura, estructuras y sistemas MEP integrados.</p>
+      <p class="dato">Edificaciones, Modelo federado, MEP</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 7 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/lanceros-1.webp", "Estructuras"], ["images/galeria/lanceros-2.webp", "Arquitectura"], ["images/galeria/lanceros-3.webp", "Protección contra incendios"], ["images/galeria/lanceros-4.webp", "Gas"], ["images/galeria/lanceros-5.webp", "Instalaciones mecánicas"], ["images/galeria/lanceros-6.webp", "Iluminación"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio Lanceros"><img src="images/proy-lanceros.webp" alt="Modelo BIM: Edificio Lanceros" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio Lanceros</h3>
+      <p>Modelos por disciplina: estructura de los niveles inferiores, arquitectura y sistemas MEP.</p>
+      <p class="dato">Edificaciones, Estructuras, MEP</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 6 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/lateral-1.webp", "Arquitectura e instalaciones"], ["images/galeria/lateral-2.webp", "Vista posterior"], ["images/galeria/lateral-3.webp", "Protección contra incendios"], ["images/galeria/lateral-4.webp", "Gas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Edificio Lateral – Jorge Chávez"><img src="images/proy-lateral.webp" alt="Modelo BIM: Edificio Lateral – Jorge Chávez" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Edificio Lateral – Jorge Chávez</h3>
+      <p>Edificio en esquina: modelo de arquitectura integrado con los sistemas de gas y contra incendios.</p>
+      <p class="dato">Edificaciones, Arquitectura, MEP</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 4 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/comas-1.webp", "Modelo estructural integrado"], ["images/galeria/comas-2.webp", "Frente de trabajo 1A"], ["images/galeria/comas-3.webp", "Frente de trabajo 1B"], ["images/galeria/comas-4.webp", "Frente de trabajo 1C"], ["images/galeria/comas-5.webp", "Vista posterior"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Centro Comercial Comas"><img src="images/proy-comas.webp" alt="Modelo BIM: Centro Comercial Comas" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Centro Comercial Comas</h3>
+      <p>Modelo estructural del centro comercial, dividido por frentes de trabajo.</p>
+      <p class="dato">Comercio, Estructuras, Frentes de trabajo</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 5 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/crosland-1.webp", "Modelo federado"], ["images/galeria/crosland-2.webp", "Estructuras"], ["images/galeria/crosland-3.webp", "Arquitectura"], ["images/galeria/crosland-4.webp", "Instalaciones sanitarias"], ["images/galeria/crosland-5.webp", "Instalaciones mecánicas"], ["images/galeria/crosland-6.webp", "Gas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Casa en ladera – Crosland D1"><img src="images/proy-crosland.webp" alt="Modelo BIM: Casa en ladera – Crosland D1" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Casa en ladera – Crosland D1</h3>
+      <p>Integración de la edificación con el modelo del terreno y sus sistemas MEP.</p>
+      <p class="dato">Vivienda, Topografía, MEP, 2024</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 6 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/santarafaela-1.webp", "Modelo federado"], ["images/galeria/santarafaela-2.webp", "Estructuras"], ["images/galeria/santarafaela-3.webp", "Arquitectura"], ["images/galeria/santarafaela-4.webp", "Instalaciones sanitarias"], ["images/galeria/santarafaela-5.webp", "Instalaciones eléctricas"], ["images/galeria/santarafaela-6.webp", "Protección contra incendios"], ["images/galeria/santarafaela-7.webp", "Instalaciones mecánicas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Santa Rafaela"><img src="images/proy-santarafaela.webp" alt="Modelo BIM: Santa Rafaela" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Santa Rafaela</h3>
+      <p>Modelo unificado de arquitectura, estructuras y MEP.</p>
+      <p class="dato">Edificaciones, Modelo federado, MEP, 2024</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 7 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/templocali-1.webp", "Modelo federado"], ["images/galeria/templocali-2.webp", "Arquitectura exterior"], ["images/galeria/templocali-3.webp", "Redes eléctricas"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Templo de Cali – obras exteriores"><img src="images/proy-templocali.webp" alt="Modelo BIM: Templo de Cali – obras exteriores" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Templo de Cali – obras exteriores</h3>
+      <p>Modelado del cerco perimétrico, pavimentos, accesos y redes exteriores de servicios.</p>
+      <p class="dato">Obras exteriores, Redes, Modelado BIM</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 3 imágenes</button>
+    </li>
+    <li class="proyecto" data-cat="educacion">
+      <h3>CIT, Universidad de Lima</h3>
+      <p>Centro de Innovaci&oacute;n Tecnol&oacute;gica. Generaci&oacute;n de entregables Asbuilt &aacute;rea MEP con metodolog&iacute;a VDC, planos sketch desde Revit para liberaci&oacute;n de sectores en obra y par&aacute;metros de Facility Management.</p>
+      <p class="dato">VDC, MEP, Facility Management, Asbuilt</p>
+    </li>
+    <li class="proyecto" data-cat="edificaciones" data-gallery='[["images/galeria/menores-1.webp", "Edificio Carmen Tacuri"], ["images/galeria/menores-2.webp", "Carmen Tacuri: estructuras"], ["images/galeria/menores-3.webp", "Vivienda unifamiliar"], ["images/galeria/menores-4.webp", "Jazmín – Puruchuca"], ["images/galeria/menores-5.webp", "Puruchuca H-8"], ["images/galeria/menores-6.webp", "Amparo – Cusco"], ["images/galeria/menores-7.webp", "Puruchuco"], ["images/galeria/menores-8.webp", "Buzones eléctricos"]]'>
+      <button type="button" class="proyecto__img" aria-label="Ampliar imagen: Proyectos de menor escala"><img src="images/proy-menores.webp" alt="Modelo BIM: Proyectos de menor escala" loading="lazy" decoding="async" width="1200" height="675"></button>
+      <h3>Proyectos de menor escala</h3>
+      <p>Viviendas, edificios pequeños y trabajos puntuales de modelado y coordinación BIM.</p>
+      <p class="dato">Vivienda, Modelado BIM, Coordinación BIM</p>
+      <p class="dato autor">Experiencia de Samuel Melendez</p>
+      <button type="button" class="enlace proyecto__mas">Ver 8 imágenes</button>
+    </li>
+  </ul>
+  <div class="mas"><button type="button" class="boton" id="projectsMore" hidden>Ver más proyectos</button></div>
 </section>
 
 </main>
 
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="footer__inner">
-    <div class="footer__brand">
-      <img src="images/img2.png?v=2" alt="BIMEDIFICA">
-      <p>Diseño y construcción con metodología BIM. Menos errores, más obra.</p>
-    </div>
-    <div class="footer__col">
-      <h4>Navega</h4>
+<div class="cierre">
+  <div class="cont">
+    <p>¿Tienes un proyecto en marcha o por empezar?</p>
+    <a class="boton" href="index.html#contacto">Consultar por un proyecto</a>
+  </div>
+</div>
+
+<footer class="pie">
+  <div class="cont">
+    <span>© <span id="year"></span> BIMEDIFICA Diseño y Construcción E.I.R.L. RUC 20612778460</span>
+    <nav aria-label="Pie de página">
       <a href="nosotros.html">Nosotros</a>
       <a href="servicios.html">Servicios</a>
       <a href="proyectos.html">Proyectos</a>
       <a href="equipo.html">Equipo</a>
-    </div>
-    <div class="footer__col">
-      <h4>Contacto</h4>
-      <a href="mailto:contacto@bimedifica.com">contacto@bimedifica.com</a>
-      <a href="tel:+51916414866">+51 916 414 866</a>
-      <a href="#">Lima, Perú</a>
-      <span style="color:var(--text-muted);font-size:.8rem;">RUC: 20612778460</span>
       <a href="https://www.linkedin.com/in/jeans-suarez/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </div>
-  <div class="footer__bottom">
-    <span>© <span id="year"></span> BIMEDIFICA Diseño y Construcción E.I.R.L · RUC 20612778460 · Lima, Perú</span>
-    <a href="#top">Volver arriba ↑</a>
+    </nav>
   </div>
 </footer>
 
@@ -624,16 +401,16 @@
   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.001 3C9.097 3 3.5 8.597 3.5 15.5c0 2.62.79 5.058 2.144 7.09L4 29l6.59-1.605A12.43 12.43 0 0 0 16.001 28C22.904 28 28.5 22.403 28.5 15.5S22.904 3 16.001 3zm0 22.74a10.2 10.2 0 0 1-5.21-1.43l-.373-.222-3.91.953.96-3.81-.243-.39a10.21 10.21 0 0 1-1.555-5.34c0-5.652 4.598-10.25 10.331-10.25 5.733 0 10.33 4.598 10.33 10.25 0 5.652-4.597 10.24-10.33 10.24zm5.66-7.67c-.31-.155-1.832-.903-2.116-1.006-.284-.103-.49-.155-.696.155-.207.31-.8 1.006-.98 1.213-.18.207-.36.232-.667.078-.31-.155-1.31-.483-2.49-1.538-.92-.82-1.54-1.834-1.72-2.144-.18-.31-.02-.477.135-.632.155-.155.31-.36.464-.541.155-.18.207-.31.31-.516.103-.207.052-.387-.026-.542-.078-.155-.7-1.687-.96-2.31-.258-.62-.52-.535-.696-.545l-.594-.01c-.207 0-.542.078-.825.387-.284.31-1.084 1.06-1.084 2.583 0 1.524 1.11 2.997 1.265 3.203.155.207 2.13 3.255 5.16 4.434 3.03 1.18 3.03.787 3.578.74.542-.052 1.832-.748 2.09-1.47.258-.722.258-1.34.18-1.47-.078-.13-.284-.207-.594-.362z"/></svg>
 </a>
 
-<!-- LIGHTBOX -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imágenes del proyecto" hidden>
-  <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">&times;</button>
-  <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Imagen anterior">&#8249;</button>
-  <figure class="lightbox__figure">
+<div class="visor" id="lightbox" role="dialog" aria-modal="true" aria-label="Imágenes del proyecto" hidden>
+  <button id="lightboxClose" aria-label="Cerrar">&times;</button>
+  <button id="lightboxPrev" aria-label="Imagen anterior">&#8249;</button>
+  <figure>
     <img id="lightboxImg" src="" alt="">
     <figcaption id="lightboxCaption" aria-live="polite"></figcaption>
   </figure>
-  <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Imagen siguiente">&#8250;</button>
+  <button id="lightboxNext" aria-label="Imagen siguiente">&#8250;</button>
 </div>
+
 <script src="js/main.js"></script>
 </body>
 </html>

@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nuestro Equipo — Especialistas BIM | BIMEDIFICA</title>
+<title>Nuestro Equipo: Especialistas BIM | BIMEDIFICA</title>
 <meta name="description" content="Conoce a los especialistas BIM detrás de BIMEDIFICA: modelado y coordinación en edificaciones, minería e infraestructura.">
 <link rel="canonical" href="https://bimedifica.com/equipo.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BIMEDIFICA">
-<meta property="og:title" content="Nuestro Equipo — BIMEDIFICA">
+<meta property="og:title" content="Nuestro Equipo: BIMEDIFICA">
 <meta property="og:description" content="Conoce a los especialistas BIM detrás de BIMEDIFICA: modelado y coordinación en edificaciones, minería e infraestructura.">
 <meta property="og:url" content="https://bimedifica.com/equipo.html">
 <meta property="og:image" content="https://bimedifica.com/images/img3.png">
@@ -20,92 +20,76 @@
 <meta name="theme-color" content="#123A5F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sitio.css">
 </head>
 <body>
 
-<!-- NAV -->
 <header class="nav" id="top">
-  <div class="nav__inner">
-    <a href="index.html" class="nav__logo">
-      <img src="images/img2.png?v=2" alt="BIMEDIFICA">
-    </a>
-    <nav class="nav__links" id="navLinks">
+  <div class="cont nav__inner">
+    <a href="index.html" class="nav__logo"><img src="images/img2.png?v=2" alt="BIMEDIFICA"></a>
+    <nav class="nav__links" id="navLinks" aria-label="Principal">
       <a href="index.html">Inicio</a>
       <a href="nosotros.html">Nosotros</a>
       <a href="servicios.html">Servicios</a>
       <a href="proyectos.html">Proyectos</a>
-      <a href="equipo.html" class="is-active">Equipo</a>
+      <a href="equipo.html" class="is-active" aria-current="page">Equipo</a>
+      <a href="index.html#contacto">Contacto</a>
     </nav>
-    <div class="nav__actions">
-      <a href="index.html#contacto" class="btn btn--primary btn--small">Contactar</a>
-      <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+    <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main>
 
-<!-- EQUIPO -->
-<section class="team" id="equipo">
-  <div class="section-head" style="max-width:var(--container);margin-inline:auto;">
-    <p class="eyebrow">Nuestro Equipo</p>
-    <h2>Las personas detrás del modelo</h2>
-  </div>
-  <div class="team__grid">
-    <div class="team-card">
-      <img class="team-card__photo" src="images/img3.png" alt="Jeans Suarez">
-      <h3>Jeans Suarez</h3>
-      <p class="team-card__role">Especialista BIM · Ing. Civil PUCP</p>
-      <p class="team-card__bio">Modelado y coordinación BIM en edificaciones (salud, educación y vivienda) y minería. Enfoque en gestión de interferencias entre especialidades.</p>
-      <div class="team-card__links">
-        <a href="https://www.linkedin.com/in/jeans-suarez/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
+<section class="cont intro">
+  <h1>Equipo</h1>
+  <p>Quienes modelan y coordinan son las mismas personas con las que vas a hablar.</p>
+</section>
 
-    <div class="team-card">
-      <img class="team-card__photo" src="images/team-samuel.webp?v=2" alt="Samuel Melendez">
-      <h3>Samuel Melendez</h3>
-      <p class="team-card__role">Especialista BIM · Ing. Civil PUCP</p>
-      <p class="team-card__bio">Modelado y coordinación BIM en edificaciones multifamiliares y minería. Enfoque en constructibilidad y detección de interferencias.</p>
-      <div class="team-card__links">
-        <a href="https://www.linkedin.com/in/samuel-melendez-gutierrez-ba8b001b4/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
+<section class="cont bloque">
+  <article class="ficha">
+    <img src="images/img3.png" alt="Jeans Suarez" width="200" height="200">
+    <div>
+      <h2>Jeans Suarez</h2>
+      <p class="rol">Especialista BIM, Ingeniería Civil PUCP</p>
+      <p>Modelado y coordinación BIM en salud, educación, vivienda y minería, con enfoque en la gestión de interferencias entre especialidades.</p>
+      <p>Algunos proyectos: Clínica Internacional de San Borja, Hospital de Pomabamba, Colegio La Brea y Puerto de Santander.</p>
+      <p><a href="https://www.linkedin.com/in/jeans-suarez/" target="_blank" rel="noopener">Perfil de LinkedIn</a></p>
     </div>
-  </div>
+  </article>
+  <article class="ficha">
+    <img src="images/team-samuel.webp?v=2" alt="Samuel Melendez" width="200" height="200">
+    <div>
+      <h2>Samuel Melendez</h2>
+      <p class="rol">Especialista BIM, Ingeniería Civil PUCP</p>
+      <p>Modelado y coordinación BIM en edificios multifamiliares y minería, con enfoque en constructibilidad y detección de interferencias.</p>
+      <p>Algunos proyectos: Edificio High Living, Conjunto Residencial Alborada, Hotel Nasca y plantas de flotación.</p>
+      <p><a href="https://www.linkedin.com/in/samuel-melendez-gutierrez-ba8b001b4/" target="_blank" rel="noopener">Perfil de LinkedIn</a></p>
+    </div>
+  </article>
+  <p class="programas"><a href="proyectos.html">Ver todos los proyectos</a></p>
 </section>
 
 </main>
 
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="footer__inner">
-    <div class="footer__brand">
-      <img src="images/img2.png?v=2" alt="BIMEDIFICA">
-      <p>Diseño y construcción con metodología BIM. Menos errores, más obra.</p>
-    </div>
-    <div class="footer__col">
-      <h4>Navega</h4>
+<div class="cierre">
+  <div class="cont">
+    <p>¿Tienes un proyecto en marcha o por empezar?</p>
+    <a class="boton" href="index.html#contacto">Consultar por un proyecto</a>
+  </div>
+</div>
+
+<footer class="pie">
+  <div class="cont">
+    <span>© <span id="year"></span> BIMEDIFICA Diseño y Construcción E.I.R.L. RUC 20612778460</span>
+    <nav aria-label="Pie de página">
       <a href="nosotros.html">Nosotros</a>
       <a href="servicios.html">Servicios</a>
       <a href="proyectos.html">Proyectos</a>
       <a href="equipo.html">Equipo</a>
-    </div>
-    <div class="footer__col">
-      <h4>Contacto</h4>
-      <a href="mailto:contacto@bimedifica.com">contacto@bimedifica.com</a>
-      <a href="tel:+51916414866">+51 916 414 866</a>
-      <a href="#">Lima, Perú</a>
-      <span style="color:var(--text-muted);font-size:.8rem;">RUC: 20612778460</span>
       <a href="https://www.linkedin.com/in/jeans-suarez/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </div>
-  <div class="footer__bottom">
-    <span>© <span id="year"></span> BIMEDIFICA Diseño y Construcción E.I.R.L · RUC 20612778460 · Lima, Perú</span>
-    <a href="#top">Volver arriba ↑</a>
+    </nav>
   </div>
 </footer>
 

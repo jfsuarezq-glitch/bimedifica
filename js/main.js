@@ -10,18 +10,12 @@ burger.addEventListener('click',()=>{
 });
 navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('is-open')));
 document.getElementById('year').textContent = new Date().getFullYear();
-const reveals = document.querySelectorAll('.about__grid,.services__grid,.projects__grid,.testimonials__grid,.cta__inner');
-reveals.forEach(el=>el.classList.add('reveal'));
-const obs = new IntersectionObserver(entries=>{
-  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');obs.unobserve(e.target);}}); 
-},{threshold:0,rootMargin:"0px 0px -40px 0px"});
-reveals.forEach(el=>obs.observe(el));
 
 // Filtros por sector y "Ver más" (solo existen en proyectos.html)
 const filters = document.getElementById('filters');
 if (filters) {
   const PAGE = 9;
-  const cards = [...document.querySelectorAll('#projectsGrid .project-card')];
+  const cards = [...document.querySelectorAll('#projectsGrid .proyecto')];
   const more = document.getElementById('projectsMore');
   let cat = 'todos', limit = PAGE;
   const matching = () => cards.filter(c => cat === 'todos' || c.dataset.cat === cat);
@@ -67,7 +61,7 @@ if (lb) {
     lbCap.textContent = items.length > 1 ? `${title} · ${caption} (${pos + 1}/${items.length})` : title;
   };
   const openLb = card => {
-    const img = card.querySelector('.project-card__header img');
+    const img = card.querySelector('.proyecto__img img');
     opener = document.activeElement;
     title = card.querySelector('h3').textContent;
     items = card.dataset.gallery ? JSON.parse(card.dataset.gallery) : [[img.getAttribute('src'), '']];
@@ -80,8 +74,8 @@ if (lb) {
     lb.hidden = true; document.body.style.overflow = '';
     if (opener) opener.focus({ preventScroll: true });
   };
-  document.querySelectorAll('.project-card').forEach(card => {
-    card.querySelectorAll('.project-card__header--img,.project-card__more').forEach(el =>
+  document.querySelectorAll('.proyecto').forEach(card => {
+    card.querySelectorAll('.proyecto__img,.proyecto__mas').forEach(el =>
       el.addEventListener('click', () => openLb(card)));
   });
   lbPrev.addEventListener('click', () => show(pos - 1));
