@@ -202,14 +202,14 @@
         <li>Lima, Perú</li>
       </ul>
     </div>
-    <form action="https://formsubmit.co/contacto@bimedifica.com" method="POST">
-      <input type="hidden" name="_subject" value="Nuevo contacto desde BIMEDIFICA">
-      <input type="hidden" name="_template" value="table">
-      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-      <label class="todo">Nombre <input type="text" name="Nombre" autocomplete="name" required></label>
-      <label>Teléfono <input type="tel" name="Teléfono" autocomplete="tel" required></label>
-      <label>Correo <input type="email" name="Email" autocomplete="email" required></label>
-      <label class="todo">Mensaje <textarea name="Mensaje" rows="4" required></textarea></label>
+    <form name="contacto" method="POST" action="/gracias.html" data-netlify="true" netlify-honeypot="_honey">
+      <input type="hidden" name="form-name" value="contacto">
+      <input type="hidden" name="subject" data-remove-prefix value="Nuevo contacto desde la web de BIMEDIFICA">
+      <p hidden><label>No llenar este campo <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
+      <label class="todo">Nombre <input type="text" name="nombre" autocomplete="name" required></label>
+      <label>Teléfono (opcional) <input type="tel" name="telefono" autocomplete="tel"></label>
+      <label>Correo <input type="email" name="email" autocomplete="email" required></label>
+      <label class="todo">Mensaje <textarea name="mensaje" rows="4" required></textarea></label>
       <button type="submit" class="boton">Enviar</button>
     </form>
   </div>
