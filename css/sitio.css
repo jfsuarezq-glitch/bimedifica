@@ -59,8 +59,8 @@ figcaption{margin-top:12px;font-size:15px;color:var(--gris);text-align:center;}
 .servicios dd{max-width:42em;}
 
 /* Equipo */
-.equipo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 28px;}
-.personas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 28px;}
+.equipo{display:grid;gap:28px;}
+.personas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 28px;}
 .persona{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:start;}
 .persona img{width:96px;height:96px;border-radius:50%;object-fit:cover;}
 .persona h3{font-size:20px;}
@@ -101,7 +101,7 @@ figcaption{margin-top:12px;font-size:15px;color:var(--gris);text-align:center;}
   .portada{grid-template-columns:1fr;gap:32px;}
   .portada figure img{max-height:440px;}
   .proyectos{grid-template-columns:repeat(2,minmax(0,1fr));}
-  .equipo,.contacto__inner{grid-template-columns:minmax(0,1fr);}
+  .contacto__inner,.personas{grid-template-columns:minmax(0,1fr);}
 }
 @media(max-width:600px){
   body{font-size:17px;}
