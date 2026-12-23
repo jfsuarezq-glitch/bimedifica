@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BIMEDIFICA — Consultoría BIM para Proyectos de Construcción</title>
-<meta name="description" content="Menos errores, más obra. Eso es BIM. Consultoría y construcción con metodología BIM en Perú.">
+<title>BIMEDIFICA | Consultoría BIM en Perú</title>
+<meta name="description" content="Consultoría BIM para edificaciones, infraestructura y minería: modelado, coordinación, estándares y automatización en Revit. Lima, Perú.">
 <link rel="canonical" href="https://bimedifica.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BIMEDIFICA">
-<meta property="og:title" content="BIMEDIFICA — Consultoría BIM para Proyectos de Construcción">
-<meta property="og:description" content="Menos errores, más obra. Eso es BIM. Consultoría y construcción con metodología BIM en Perú.">
+<meta property="og:title" content="BIMEDIFICA | Consultoría BIM en Perú">
+<meta property="og:description" content="Consultoría BIM para edificaciones, infraestructura y minería: modelado, coordinación, estándares y automatización en Revit. Lima, Perú.">
 <meta property="og:url" content="https://bimedifica.com/">
 <meta property="og:image" content="https://bimedifica.com/images/img1.png">
 <meta property="og:locale" content="es_PE">
@@ -20,154 +20,157 @@
 <meta name="theme-color" content="#123A5F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sitio.css">
 </head>
 <body>
 
-<!-- NAV -->
 <header class="nav" id="top">
-  <div class="nav__inner">
-    <a href="#top" class="nav__logo">
-      <img src="images/img2.png?v=2" alt="BIMEDIFICA">
-    </a>
-    <nav class="nav__links" id="navLinks">
-      <a href="#top" class="is-active">Inicio</a>
+  <div class="cont nav__inner">
+    <a href="#top" class="nav__logo"><img src="images/img2.png?v=2" alt="BIMEDIFICA"></a>
+    <nav class="nav__links" id="navLinks" aria-label="Principal">
+      <a href="#top" class="is-active" aria-current="page">Inicio</a>
       <a href="nosotros.html">Nosotros</a>
       <a href="servicios.html">Servicios</a>
       <a href="proyectos.html">Proyectos</a>
       <a href="equipo.html">Equipo</a>
+      <a href="#contacto">Contacto</a>
     </nav>
-    <div class="nav__actions">
-      <a href="#contacto" class="btn btn--primary btn--small">Contactar</a>
-      <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+    <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero__inner">
-    <div class="hero__text">
-      <div class="hero__badge">BIM · Consultoría</div>
-      <h1 class="hero__headline">Menos errores,<br>más <em>obra.</em><br>Eso es BIM.</h1>
-      <p class="hero__sub">Optimizamos proyectos de diseño y construcción con metodología BIM — reduciendo costos, plazos y errores desde la etapa más temprana.</p>
-      <div class="hero__cta">
-        <a href="servicios.html" class="btn btn--primary">Nuestros servicios</a>
-        <a href="#contacto" class="btn btn--ghost">Conversemos</a>
-      </div>
-    </div>
-
-    <div class="hero__card">
-      <p class="hero__card-label">Proceso BIM / Cómo trabajamos</p>
-      <div class="bim-steps">
-        <div class="bim-step">
-          <span class="bim-step__num">01</span>
-          <div class="bim-step__text">
-            <h4>Diagnóstico y planificación</h4>
-            <p>Evaluamos tu proyecto y definimos el plan BIM</p>
-          </div>
-        </div>
-        <div class="bim-step">
-          <span class="bim-step__num">02</span>
-          <div class="bim-step__text">
-            <h4>Modelado y coordinación</h4>
-            <p>Modelo federado con detección de interferencias</p>
-          </div>
-        </div>
-        <div class="bim-step">
-          <span class="bim-step__num">03</span>
-          <div class="bim-step__text">
-            <h4>Entrega y soporte</h4>
-            <p>Documentación, métricas y acompañamiento en obra</p>
-          </div>
-        </div>
-      </div>
+<section class="cont portada">
+  <div>
+    <h1>Consultoría BIM para edificaciones, infraestructura y minería</h1>
+    <p>Modelamos, coordinamos y documentamos proyectos de construcción. También desarrollamos herramientas a medida para Revit.</p>
+    <div class="portada__acciones">
+      <a class="boton" href="proyectos.html">Ver proyectos</a>
+      <a href="#contacto">Consultar por un proyecto</a>
     </div>
   </div>
-
-  <!-- STATS — EDITA con datos reales (7a, 7b, 7c) -->
-  <div class="stats">
-    <div class="stat">
-      <span class="stat__num">5+</span>
-      <span class="stat__label">Años de experiencia BIM</span>
-    </div>
-    <div class="stat">
-      <span class="stat__num">10+</span>
-      <span class="stat__label">Proyectos entregados</span>
-    </div>
-    <div class="stat">
-      <span class="stat__num">3</span>
-      <span class="stat__label">Especialidades · ARQ · STR · MEP</span>
-    </div>
-  </div>
+  <figure>
+    <img src="images/portada-highliving.webp" alt="Modelo BIM federado del edificio High Living, con sus sótanos" width="747" height="1000">
+    <figcaption>Edificio High Living, modelo federado. Experiencia de Samuel Melendez.</figcaption>
+  </figure>
 </section>
 
-<!-- STRIP -->
-<div class="strip">
-  <div class="strip__row">
-    <span>Modelado BIM</span><span>Coordinación 3D</span><span>Detección de Interferencias</span>
-    <span>Simulación 4D</span><span>Metrados 5D</span><span>ISO 19650</span>
-    <span>Automatización BIM</span><span>Diseño Integral</span>
-    <span>Modelado BIM</span><span>Coordinación 3D</span><span>Detección de Interferencias</span>
-    <span>Simulación 4D</span><span>Metrados 5D</span><span>ISO 19650</span>
-    <span>Automatización BIM</span><span>Diseño Integral</span>
+<section class="cont bloque" id="proyectos">
+  <div class="titulo">
+    <h2>Proyectos</h2>
+    <a href="proyectos.html">Ver los 41 proyectos</a>
   </div>
-</div>
+  <ul class="proyectos">
+      <li>
+        <img src="images/proy-clinica.webp" alt="Modelo BIM: Clínica Internacional, San Borja" loading="lazy" decoding="async" width="1200" height="675">
+        <h3>Clínica Internacional, San Borja</h3>
+        <p>Coordinación MEP, planos de construcción y modelo as-built.</p>
+        <p class="dato">Salud, LOD 400</p>
+      </li>
+      <li>
+        <img src="images/proy-flotacion2l.webp" alt="Modelo BIM: Planta de flotación de dos líneas" loading="lazy" decoding="async" width="1200" height="675">
+        <h3>Planta de flotación de dos líneas</h3>
+        <p>Tuberías de proceso, equipos, plataformas y estructuras metálicas.</p>
+        <p class="dato">Minería</p>
+      </li>
+      <li>
+        <img src="images/proy-labrea.webp" alt="Modelo BIM: Colegio La Brea" loading="lazy" decoding="async" width="1200" height="675">
+        <h3>Colegio La Brea</h3>
+        <p>Coordinación en obra, reportes 4D y 5D, y parámetros COBie.</p>
+        <p class="dato">Educación, Chiclayo</p>
+      </li>
+      <li>
+        <img src="images/proy-hotelnasca.webp" alt="Modelo BIM: Hotel Nasca" loading="lazy" decoding="async" width="1200" height="675">
+        <h3>Hotel Nasca</h3>
+        <p>Remodelación y ampliación por fases, con lo existente y lo nuevo en modelos separados.</p>
+        <p class="dato">Edificaciones</p>
+      </li>
+      <li>
+        <img src="images/proy-santander.webp" alt="Modelo BIM: Puerto de Santander" loading="lazy" decoding="async" width="1200" height="675">
+        <h3>Puerto de Santander</h3>
+        <p>Modelo de la terminal a partir de nube de puntos.</p>
+        <p class="dato">Infraestructura, LOD 300</p>
+      </li>
+      <li>
+        <img src="images/proy-alfonso.webp" alt="Modelo BIM: Multifamiliar Alfonso Suárez" loading="lazy" decoding="async" width="1200" height="675">
+        <h3>Multifamiliar Alfonso Suárez</h3>
+        <p>Arquitectura, estructura e instalaciones, con planos, metrados y cronograma.</p>
+        <p class="dato">Vivienda, LOD 300</p>
+      </li>
+  </ul>
+</section>
 
-<!-- CTA / CONTACTO -->
-<section class="cta" id="contacto">
-  <div class="cta__inner">
-    <p class="eyebrow" style="color:rgba(255,255,255,.7)">Contáctanos</p>
-    <h2>¿Listo para construir mejor?</h2>
-    <p class="cta__text">Escríbenos y en menos de 24 horas un especialista se comunica contigo.</p>
-    <div class="cta__grid">
-      <form class="cta__form" action="https://formsubmit.co/contacto@bimedifica.com" method="POST">
-        <input type="hidden" name="_subject" value="Nuevo contacto desde BIMEDIFICA">
-        <input type="hidden" name="_template" value="table">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-        <input type="text" name="Nombre" placeholder="Nombre" required>
-        <input type="tel" name="Teléfono" placeholder="Teléfono" required>
-        <input type="email" name="Email" placeholder="Email" required>
-        <textarea name="Mensaje" placeholder="Mensaje" rows="4" required></textarea>
-        <button type="submit" class="btn btn--primary btn--lg">Enviar</button>
-      </form>
+<section class="cont bloque" id="servicios">
+  <h2>Servicios</h2>
+  <dl class="servicios">
+      <div><dt>Modelado BIM</dt><dd>Modelos de arquitectura, estructura e instalaciones, con el nivel de detalle que pide el proyecto y listos para sacar metrados.</dd></div>
+      <div><dt>Coordinación BIM</dt><dd>Reunimos los modelos de todas las especialidades, detectamos interferencias y entregamos reportes claros para resolverlas antes de la obra.</dd></div>
+      <div><dt>BEP y estándares</dt><dd>Plan de ejecución BIM, niveles de desarrollo, protocolos de entrega y responsabilidades.</dd></div>
+      <div><dt>Automatización en Revit</dt><dd>Herramientas a medida con pyRevit para modelar, revisar, metrar y emitir planos. <a href="servicios.html#automatizacion">Ver qué automatizamos</a></dd></div>
+  </dl>
+</section>
+
+<section class="cont bloque equipo" id="equipo">
+  <h2>Quién hace el trabajo</h2>
+  <div class="personas">
+    <div class="persona">
+      <img src="images/img3.png" alt="Jeans Suarez" loading="lazy">
+      <div>
+        <h3>Jeans Suarez</h3>
+        <p>Ingeniería Civil, PUCP. Salud, educación, vivienda y minería.</p>
+        <p><a href="https://www.linkedin.com/in/jeans-suarez/" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
     </div>
+    <div class="persona">
+      <img src="images/team-samuel.webp?v=2" alt="Samuel Melendez" loading="lazy">
+      <div>
+        <h3>Samuel Melendez</h3>
+        <p>Ingeniería Civil, PUCP. Edificios multifamiliares y minería.</p>
+        <p><a href="https://www.linkedin.com/in/samuel-melendez-gutierrez-ba8b001b4/" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+    </div>
+  </div>
+  <p class="programas">Trabajamos con Revit, Navisworks, Tekla Structures, AutoCAD, Civil 3D, ReCap, Revizto, Autodesk Construction Cloud, Dynamo, pyRevit, Primavera P6 y Power BI.</p>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="cont bloque contacto__inner">
+    <div class="contacto__datos">
+      <h2>Contacto</h2>
+      <p>Cuéntanos qué proyecto tienes, en qué etapa está y qué necesitas. Respondemos en menos de 24 horas.</p>
+      <ul>
+        <li><a href="mailto:contacto@bimedifica.com">contacto@bimedifica.com</a></li>
+        <li><a href="https://wa.me/51916414866?text=Hola%2C%20quiero%20más%20información%20sobre%20BIMEDIFICA" target="_blank" rel="noopener">+51 916 414 866 (WhatsApp)</a></li>
+        <li>Lima, Perú</li>
+      </ul>
+    </div>
+    <form action="https://formsubmit.co/contacto@bimedifica.com" method="POST">
+      <input type="hidden" name="_subject" value="Nuevo contacto desde BIMEDIFICA">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <label class="todo">Nombre <input type="text" name="Nombre" autocomplete="name" required></label>
+      <label>Teléfono <input type="tel" name="Teléfono" autocomplete="tel" required></label>
+      <label>Correo <input type="email" name="Email" autocomplete="email" required></label>
+      <label class="todo">Mensaje <textarea name="Mensaje" rows="4" required></textarea></label>
+      <button type="submit" class="boton">Enviar</button>
+    </form>
   </div>
 </section>
 
 </main>
 
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="footer__inner">
-    <div class="footer__brand">
-      <img src="images/img2.png?v=2" alt="BIMEDIFICA">
-      <p>Diseño y construcción con metodología BIM. Menos errores, más obra.</p>
-    </div>
-    <div class="footer__col">
-      <h4>Navega</h4>
+<footer class="pie">
+  <div class="cont">
+    <span>© <span id="year"></span> BIMEDIFICA Diseño y Construcción E.I.R.L. RUC 20612778460</span>
+    <nav aria-label="Pie de página">
       <a href="nosotros.html">Nosotros</a>
       <a href="servicios.html">Servicios</a>
       <a href="proyectos.html">Proyectos</a>
       <a href="equipo.html">Equipo</a>
-    </div>
-    <div class="footer__col">
-      <h4>Contacto</h4>
-      <a href="mailto:contacto@bimedifica.com">contacto@bimedifica.com</a>
-      <a href="tel:+51916414866">+51 916 414 866</a>
-      <a href="#">Lima, Perú</a>
-      <span style="color:var(--text-muted);font-size:.8rem;">RUC: 20612778460</span>
       <a href="https://www.linkedin.com/in/jeans-suarez/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </div>
-  <div class="footer__bottom">
-    <span>© <span id="year"></span> BIMEDIFICA Diseño y Construcción E.I.R.L · RUC 20612778460 · Lima, Perú</span>
-    <a href="#top">Volver arriba ↑</a>
+    </nav>
   </div>
 </footer>
 
