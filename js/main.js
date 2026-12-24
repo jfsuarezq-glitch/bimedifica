@@ -138,7 +138,7 @@ if (tabs) {
     if (!b) return;
     tabs.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
     img.src = b.dataset.img;
-    img.alt = `Edificio High Living: ${b.textContent}`;
+    img.alt = `Edificio residencial: ${b.textContent}`;
     text.textContent = b.dataset.texto;
   });
 }
